@@ -1,0 +1,3625 @@
+{
+  "metadata": {
+    "extraction_timestamp_most_recent": "2026-12-11T05:57:18.819170+00:00",
+    "employers_list": [
+      "01.AI",
+      "11x",
+      "1X",
+      "AAON",
+      "Abridge",
+      "ACM Research",
+      "Adobe",
+      "AE Studio",
+      "Agile Robots",
+      "Agility Robotics",
+      "Airfoil",
+      "AIUC",
+      "Aleph Alpha",
+      "Alibaba Group",
+      "Amazon",
+      "Ambience Healthcare",
+      "AMD",
+      "AMI Labs",
+      "Anaconda",
+      "Andon Labs",
+      "Anduril",
+      "Ant Group",
+      "Anthropic",
+      "ANYbotics",
+      "Anyscale",
+      "Appen",
+      "Apple",
+      "Applied Digital",
+      "Applied Intuition",
+      "Applied Materials",
+      "Apptronik",
+      "Arcade",
+      "Arcadia Science",
+      "Arcee AI",
+      "Arena",
+      "Arize AI",
+      "Arthur AI",
+      "Artificial Analysis",
+      "Artisan",
+      "Atoms",
+      "Augment Code",
+      "Aurora",
+      "Axelera AI",
+      "Baichuan AI",
+      "Baidu",
+      "Basecamp Research",
+      "Baseten",
+      "Beam",
+      "Bioptimus",
+      "Biren Technology",
+      "Black Forest Labs",
+      "Bland AI",
+      "Boltz",
+      "Boundary",
+      "Braintrust",
+      "Bright Data",
+      "Bright Machines",
+      "Broadcom",
+      "Browserbase",
+      "ByteDance",
+      "Cambricon",
+      "Canva",
+      "Cartesia",
+      "Cerebras",
+      "Chai Discovery",
+      "Character.AI",
+      "Chemify",
+      "Civitai",
+      "Clay",
+      "ClearML",
+      "Cloudflare",
+      "CloudsineAI",
+      "CodeRabbit",
+      "Cognition",
+      "Cohere",
+      "Comet",
+      "Composio",
+      "Concordia AI",
+      "Confident AI",
+      "CopilotKit",
+      "Coralogix",
+      "CoreWeave",
+      "Coval",
+      "Cradle",
+      "Cresta",
+      "CrewAI",
+      "Crusoe",
+      "Cursor",
+      "CuspAI",
+      "d-Matrix",
+      "DagsHub",
+      "Daily",
+      "Databricks",
+      "Datadog",
+      "Dataloop",
+      "Decagon",
+      "DeepInfra",
+      "DeepSeek",
+      "Dell",
+      "Descript",
+      "Dexterity",
+      "DFSX",
+      "Diffbot",
+      "Dify",
+      "Diligent Robotics",
+      "Discord",
+      "Discovery Loop",
+      "Docker",
+      "Dosu",
+      "Duality AI",
+      "Dust",
+      "Dynatrace",
+      "E2B",
+      "Eaton",
+      "Edison Scientific",
+      "Element Labs",
+      "ElevenLabs",
+      "EliseAI",
+      "EnCharge AI",
+      "Encord",
+      "Etched",
+      "Eudia",
+      "Evident Machines",
+      "Evidently AI",
+      "Exa",
+      "Factory",
+      "fal",
+      "Fiddler AI",
+      "Field AI",
+      "Figure AI",
+      "Firecrawl",
+      "Fireworks",
+      "Fiscal.ai",
+      "Freed",
+      "Frencken",
+      "FuriosaAI",
+      "Gamma",
+      "Gecko Robotics",
+      "General Intuition",
+      "Generalist AI",
+      "Generate:Biomedicines",
+      "Genesis AI",
+      "Genesis Molecular AI",
+      "GitLab",
+      "Glean",
+      "GlobalFoundries",
+      "GMI Cloud",
+      "Goodfire",
+      "Google",
+      "Grafana Labs",
+      "Granola",
+      "Graphcore",
+      "Guild",
+      "H Company",
+      "Hadrian",
+      "Harvey",
+      "Hatchet",
+      "Hebbia",
+      "HeyGen",
+      "Hippocratic AI",
+      "Honeycomb",
+      "HoneyHive",
+      "HP",
+      "Huawei",
+      "Hugging Face",
+      "HumanSignal",
+      "Iambic Therapeutics",
+      "IBM",
+      "Ichor",
+      "iMerit",
+      "Inferact",
+      "Inngest",
+      "Insilico Medicine",
+      "Intel",
+      "Intelligence",
+      "Intrinsic",
+      "Invisible Technologies",
+      "IREN",
+      "Isomorphic Labs",
+      "JD.com",
+      "JFrog",
+      "KLA",
+      "Kodiak",
+      "Krea",
+      "Kuaishou Technology",
+      "Labelbox",
+      "Lam Research",
+      "Lambda",
+      "Laminar",
+      "LandingAI",
+      "LangChain",
+      "Langfuse",
+      "LastMile AI",
+      "Latent Labs",
+      "LEGO",
+      "Legora",
+      "Letta",
+      "LG AI Research",
+      "Lightly",
+      "Lightmatter",
+      "Lila Sciences",
+      "Lindy",
+      "Liquid AI",
+      "LiteLLM",
+      "LiveKit",
+      "LlamaIndex",
+      "LLM Stats",
+      "Lovable",
+      "Luma AI",
+      "Luminance",
+      "Lunary",
+      "Magic",
+      "Manus",
+      "Marvell",
+      "Mastra",
+      "Maxim AI",
+      "MediaTek",
+      "Meituan",
+      "Menlo Research",
+      "Mercor",
+      "Meta",
+      "Micron",
+      "Microsoft",
+      "Midjourney",
+      "MiniMax",
+      "Mirage",
+      "Mistral AI",
+      "Modal",
+      "ModelML",
+      "Modular",
+      "MongoDB",
+      "Moonshot AI",
+      "Moonvalley",
+      "Moore Threads",
+      "Mythic",
+      "Nabla",
+      "Nabla Bio",
+      "NAVER",
+      "Nebius",
+      "NeoCognition",
+      "Neros",
+      "Nestria AI",
+      "Netflix",
+      "New Relic",
+      "NexGen Cloud",
+      "Nomic AI",
+      "Northern Data",
+      "Notion",
+      "Nous Research",
+      "Nova",
+      "Nscale",
+      "NVIDIA",
+      "Odyssey",
+      "Okareo",
+      "Ollama",
+      "Onto Innovation",
+      "OpenAI",
+      "Openbenchmarks",
+      "OpenEvidence",
+      "OpenRouter",
+      "Oracle",
+      "Orbital Industries",
+      "Orkes",
+      "Owkin",
+      "Parallel Domain",
+      "Parloa",
+      "Patronus AI",
+      "Periodic Labs",
+      "Perplexity",
+      "Phonely",
+      "Photoroom",
+      "Physical Intelligence",
+      "Pika",
+      "PolyAI",
+      "Poolside",
+      "Positron",
+      "Prefect",
+      "Prime Intellect",
+      "Profluent",
+      "PromptLayer",
+      "PT Adaro Andalan Indonesia Tbk",
+      "PT Alamtri Resources Indonesia Tbk",
+      "PT Cisadane Sawit Raya Tbk",
+      "PT Darma Henwa Tbk",
+      "PT Janu Putra Sejahtera Tbk",
+      "PT Japfa Comfeed Indonesia Tbk",
+      "PT Malindo Feedmill Tbk",
+      "PT Mandiri Herindo Adiperkasa Tbk",
+      "PT Pulau Subur Tbk",
+      "PT Resource Alam Indonesia Tbk",
+      "PT Sumber Tani Agung Resources Tbk",
+      "Pydantic",
+      "Qualcomm",
+      "Qwen",
+      "Radiant",
+      "Radical AI",
+      "Ragas",
+      "Rain AI",
+      "Raindrop AI",
+      "Rebellions",
+      "Recursion",
+      "Reddit",
+      "Reflection AI",
+      "Regie.ai",
+      "Relae",
+      "Relation Therapeutics",
+      "Relevance AI",
+      "Replit",
+      "Resaro",
+      "Resolution",
+      "Respan",
+      "Retell AI",
+      "Ricursive Intelligence",
+      "Rise Data Labs",
+      "Roboflow",
+      "Rogo",
+      "RunPod",
+      "Runway",
+      "Safe Superintelligence",
+      "Sakana AI",
+      "Salesforce",
+      "SambaNova",
+      "Samsung",
+      "Sanctuary AI",
+      "SandboxAQ",
+      "Sandisk",
+      "SAP",
+      "Saronic Technologies",
+      "Scale AI",
+      "Scaleway",
+      "Scorecard",
+      "Seagate",
+      "SemiAnalysis",
+      "SenseTime",
+      "Sentry",
+      "Serve Robotics",
+      "Shield AI",
+      "Sierra",
+      "Silicon Motion",
+      "SiMa.ai",
+      "Singtel",
+      "SK Group",
+      "Skild AI",
+      "Skydio",
+      "Snap",
+      "Sony",
+      "Sourcegraph",
+      "SpAItial",
+      "Stability AI",
+      "Stack AI",
+      "StarHub",
+      "Stripe",
+      "Suki",
+      "Suno",
+      "SuperAnnotate",
+      "Surge AI",
+      "Synthesia",
+      "Temporal",
+      "Tencent",
+      "TensorWave",
+      "Tenstorrent",
+      "Teradyne",
+      "Terray Therapeutics",
+      "Thinking Machines",
+      "Together AI",
+      "Tokyo Electron",
+      "Toloka",
+      "Toshiba TEC",
+      "TrueFoundry",
+      "turbopuffer",
+      "Twelve Labs",
+      "Ultralytics",
+      "Unconventional AI",
+      "Union.ai",
+      "Unitree",
+      "Vals AI",
+      "Vapi",
+      "Verda",
+      "Vertiv",
+      "Viam",
+      "Voltage Park",
+      "Voxel51",
+      "Vultr",
+      "Waabi",
+      "Waymo",
+      "Wayve",
+      "Western Digital",
+      "World Labs",
+      "Writer",
+      "xAI",
+      "Xaira Therapeutics",
+      "XBOW",
+      "Xiaohongshu",
+      "Xiaomi",
+      "Zhipu AI",
+      "Zipline"
+    ],
+    "source_company_urls": {
+      "01.AI": "https://01ai.jobs.feishu.cn/index/position/list",
+      "11x": "https://jobs.gem.com/11x-ai",
+      "1X": "https://jobs.ashbyhq.com/1x",
+      "AAON": "https://aaon.wd108.myworkdayjobs.com/AAON",
+      "Abridge": "https://jobs.ashbyhq.com/abridge",
+      "ACM Research": "https://www.acmr.com/careers/",
+      "Adobe": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
+      "AE Studio": "https://job-boards.greenhouse.io/aestudio",
+      "Agile Robots": "https://job-boards.greenhouse.io/agilerobotsse",
+      "Agility Robotics": "https://job-boards.greenhouse.io/agilityrobotics",
+      "Airfoil": "https://www.airfoil.studio/careers",
+      "AIUC": "https://jobs.ashbyhq.com/aiuc",
+      "Aleph Alpha": "https://jobs.ashbyhq.com/AlephAlpha",
+      "Alibaba Group": "https://talent.alibaba.com/en/home",
+      "Amazon": "https://www.amazon.jobs/en/location/singapore-singapore?offset=0&result_limit=10&sort=recent&distanceType=Mi&radius=24km&latitude=&longitude=&loc_group_id=&loc_query=&base_query=&city=&country=&region=&county=&query_options=&",
+      "Ambience Healthcare": "https://jobs.ashbyhq.com/ambiencehealthcare",
+      "AMD": "https://careers.amd.com/careers-home/jobs?location=Singapore,%20Singapore&woe=7&regionCode=SG&stretchUnit=MILES&stretch=10&page=1&sortBy=posted_date&descending=true",
+      "AMI Labs": "https://jobs.ashbyhq.com/ami",
+      "Anaconda": "https://www.anaconda.com/about-us/careers",
+      "Andon Labs": "https://andonlabs.com/join",
+      "Anduril": "https://job-boards.greenhouse.io/andurilindustries",
+      "Ant Group": "https://talent.antgroup.com/off-campus?search=",
+      "Anthropic": "https://www.anthropic.com/careers/jobs",
+      "ANYbotics": "https://jobs.lever.co/anybotics",
+      "Anyscale": "https://jobs.ashbyhq.com/anyscale",
+      "Appen": "https://jobs.lever.co/appen-2",
+      "Apple": "https://jobs.apple.com/en-sg/search?location=singapore-SGP",
+      "Applied Digital": "https://www.applieddigital.com/careers",
+      "Applied Intuition": "https://jobs.ashbyhq.com/applied",
+      "Applied Materials": "https://careers.appliedmaterials.com/careers?start=0&pid=790313694420&sort_by=timestamp&filter_country=Singapore",
+      "Apptronik": "https://job-boards.greenhouse.io/apptronik",
+      "Arcade": "https://jobs.ashbyhq.com/arcade",
+      "Arcadia Science": "https://job-boards.greenhouse.io/arcadiascience",
+      "Arcee AI": "https://job-boards.greenhouse.io/arceeai",
+      "Arena": "https://jobs.ashbyhq.com/arena",
+      "Arize AI": "https://job-boards.greenhouse.io/arizeai",
+      "Arthur AI": "https://jobs.ashbyhq.com/arthur-ai",
+      "Artificial Analysis": "https://artificialanalysis.ai/careers",
+      "Artisan": "https://jobs.ashbyhq.com/artisan",
+      "Atoms": "https://job-boards.greenhouse.io/atoms",
+      "Augment Code": "https://www.augmentcode.com/careers",
+      "Aurora": "https://aurora.tech/careers",
+      "Axelera AI": "https://jobs.ashbyhq.com/axelera",
+      "Baichuan AI": "https://cq6qe6bvfr6.jobs.feishu.cn/646926/",
+      "Baidu": "https://talent.baidu.com/jobs/social-list?search=",
+      "Basecamp Research": "https://jobs.ashbyhq.com/basecamp-research",
+      "Baseten": "https://www.baseten.co/resources/careers/",
+      "Beam": "https://www.ycombinator.com/companies/beam/jobs",
+      "Bioptimus": "https://job-boards.greenhouse.io/bioptimus8",
+      "Biren Technology": "https://app.mokahr.com/social-recruitment/biren/44726",
+      "Black Forest Labs": "https://jobs.ashbyhq.com/black-forest-labs",
+      "Bland AI": "https://jobs.ashbyhq.com/bland",
+      "Boltz": "https://jobs.gem.com/boltz",
+      "Boundary": "https://www.ycombinator.com/companies/boundary/jobs",
+      "Braintrust": "https://jobs.ashbyhq.com/Braintrust",
+      "Bright Data": "https://brightdata.com/careers?department=all&pos_l=sg-singapore",
+      "Bright Machines": "https://jobs.lever.co/brightmachines",
+      "Broadcom": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+      "Browserbase": "https://job-boards.greenhouse.io/browserbaseinc",
+      "ByteDance": "https://joinbytedance.com/search?recruitment_id_list=&job_category_id_list=&subject_id_list=&location_code_list=&keyword=&limit=12&offset=0",
+      "Cambricon": "https://app.mokahr.com/campus-recruitment/cambricon/44201",
+      "Canva": "https://careers.smartrecruiters.com/Canva",
+      "Cartesia": "https://www.cartesia.ai/careers",
+      "Cerebras": "https://www.cerebras.ai/open-positions",
+      "Chai Discovery": "https://jobs.ashbyhq.com/chaidiscovery",
+      "Character.AI": "https://jobs.ashbyhq.com/character",
+      "Chemify": "https://www.chemify.io/careers",
+      "Civitai": "https://apply.workable.com/civitai/",
+      "Clay": "https://jobs.ashbyhq.com/claylabs",
+      "ClearML": "https://clear.ml/careers",
+      "Cloudflare": "https://job-boards.greenhouse.io/cloudflare",
+      "CloudsineAI": "https://www.cloudsine.tech/careers/",
+      "CodeRabbit": "https://jobs.ashbyhq.com/coderabbit",
+      "Cognition": "https://jobs.ashbyhq.com/cognition",
+      "Cohere": "https://jobs.ashbyhq.com/cohere",
+      "Comet": "https://www.comet.com/site/about-us/careers/",
+      "Composio": "https://jobs.ashbyhq.com/composio",
+      "Concordia AI": "https://concordia-ai.com/about-us/careers/",
+      "Confident AI": "https://www.confident-ai.com/careers",
+      "CopilotKit": "https://www.copilotkit.ai/careers",
+      "Coralogix": "https://www.comeet.com/jobs/coralogix/06.004",
+      "CoreWeave": "https://job-boards.greenhouse.io/coreweave",
+      "Coval": "https://www.ycombinator.com/companies/coval/jobs",
+      "Cradle": "https://jobs.ashbyhq.com/cradlebio",
+      "Cresta": "https://cresta.com/careers",
+      "CrewAI": "https://apply.workable.com/crewai/",
+      "Crusoe": "https://jobs.ashbyhq.com/Crusoe",
+      "Cursor": "https://cursor.com/careers",
+      "CuspAI": "https://jobs.ashbyhq.com/cuspai",
+      "d-Matrix": "https://jobs.ashbyhq.com/d-Matrix",
+      "DagsHub": "https://apply.workable.com/dagshub/",
+      "Daily": "https://www.daily.co/company/careers/",
+      "Databricks": "https://job-boards.greenhouse.io/databricks",
+      "Datadog": "https://careers.datadoghq.com/all-jobs/",
+      "Dataloop": "https://dataloop.ai/careers/",
+      "Decagon": "https://decagon.ai/careers",
+      "DeepInfra": "https://jobs.gem.com/deep-infra",
+      "DeepSeek": "https://talent.deepseek.com/",
+      "Dell": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/jobs?location=Singapore&locationId=300000000471332&locationLevel=country&mode=location",
+      "Descript": "https://job-boards.greenhouse.io/descript",
+      "Dexterity": "https://jobs.lever.co/dexterity",
+      "DFSX": "https://www.dfsx.com/about/careers/social-recruitment/societylist",
+      "Diffbot": "https://careers.jobscore.com/careers/diffbot",
+      "Dify": "https://join.dify.ai/roles",
+      "Diligent Robotics": "https://job-boards.greenhouse.io/diligentrobotics",
+      "Discord": "https://job-boards.greenhouse.io/discord",
+      "Discovery Loop": "https://jobs.ashbyhq.com/Discovery-Loop",
+      "Docker": "https://jobs.ashbyhq.com/docker",
+      "Dosu": "https://jobs.ashbyhq.com/dosu",
+      "Duality AI": "https://www.duality.ai/careers",
+      "Dust": "https://jobs.ashbyhq.com/dust",
+      "Dynatrace": "https://www.dynatrace.com/careers/jobs/",
+      "E2B": "https://jobs.ashbyhq.com/e2b",
+      "Eaton": "https://eaton.eightfold.ai/careers?start=0&location=Singapore%2C+SG&pid=687237599337&sort_by=timestamp&filter_include_remote=1",
+      "Edison Scientific": "https://jobs.ashbyhq.com/Edison%20Scientific",
+      "Element Labs": "https://lmstudio.ai/careers",
+      "ElevenLabs": "https://elevenlabs.io/careers/positions",
+      "EliseAI": "https://jobs.ashbyhq.com/EliseAI",
+      "EnCharge AI": "https://job-boards.greenhouse.io/enchargeai36",
+      "Encord": "https://jobs.ashbyhq.com/encord",
+      "Etched": "https://jobs.ashbyhq.com/etched",
+      "Eudia": "https://job-boards.greenhouse.io/eudia",
+      "Evident Machines": "https://www.ycombinator.com/companies/evident-machines/jobs",
+      "Evidently AI": "https://www.ycombinator.com/companies/evidently-ai/jobs",
+      "Exa": "https://jobs.ashbyhq.com/exa",
+      "Factory": "https://factory.com/company#careers",
+      "fal": "https://jobs.ashbyhq.com/fal-ai",
+      "Fiddler AI": "https://jobs.ashbyhq.com/fiddler-ai",
+      "Field AI": "https://jobs.lever.co/field-ai",
+      "Figure AI": "https://job-boards.greenhouse.io/figureai",
+      "Firecrawl": "https://jobs.ashbyhq.com/firecrawl",
+      "Fireworks": "https://jobs.ashbyhq.com/fireworks",
+      "Fiscal.ai": "https://apply.workable.com/fiscal-ai/#jobs",
+      "Freed": "https://jobs.ashbyhq.com/freed",
+      "Frencken": "https://explorefrencken.com/job-openings/?_sft_location=singapore-singapore",
+      "FuriosaAI": "https://job-boards.greenhouse.io/furiosaai",
+      "Gamma": "https://careers.gamma.app/",
+      "Gecko Robotics": "https://jobs.ashbyhq.com/gecko-robotics",
+      "General Intuition": "https://jobs.ashbyhq.com/generalintuition-medal",
+      "Generalist AI": "https://generalistai.com/careers",
+      "Generate:Biomedicines": "https://job-boards.greenhouse.io/generatebiomedicines",
+      "Genesis AI": "https://jobs.ashbyhq.com/genesis",
+      "Genesis Molecular AI": "https://jobs.ashbyhq.com/genesis-molecular-ai",
+      "GitLab": "https://job-boards.greenhouse.io/gitlab",
+      "Glean": "https://job-boards.greenhouse.io/gleanwork",
+      "GlobalFoundries": "https://careers.gf.com/careers?start=0&location=Singapore&pid=815396260786&sort_by=timestamp&filter_include_remote=1&filter_include_relocation=0",
+      "GMI Cloud": "https://www.gmicloud.ai/en/company/career",
+      "Goodfire": "https://job-boards.greenhouse.io/goodfire",
+      "Google": "https://careers.google.com/jobs/results/?q=&location=Singapore",
+      "Grafana Labs": "https://job-boards.greenhouse.io/grafanalabs",
+      "Granola": "https://jobs.ashbyhq.com/granola",
+      "Graphcore": "https://job-boards.greenhouse.io/graphcore",
+      "Guild": "https://jobs.ashbyhq.com/guild",
+      "H Company": "https://jobs.ashbyhq.com/hcompany",
+      "Hadrian": "https://jobs.ashbyhq.com/hadrian-automation",
+      "Harvey": "https://www.harvey.ai/careers",
+      "Hatchet": "https://www.ycombinator.com/companies/hatchet-run/jobs",
+      "Hebbia": "https://www.hebbia.com/careers/",
+      "HeyGen": "https://job-boards.greenhouse.io/heygen",
+      "Hippocratic AI": "https://hippocraticai.com/careers/",
+      "Honeycomb": "https://job-boards.greenhouse.io/honeycomb",
+      "HoneyHive": "https://careers.honeyhive.ai/",
+      "HP": "https://apply.hp.com/careers?start=0&location=Singapore&pid=41989892&sort_by=timestamp&filter_include_remote=1&filter_seniority=experienced",
+      "Huawei": "https://career.huawei.com/reccampportal/portal5/social-recruitment.html?jobFamilyCode=&countryCode=#jobList",
+      "Hugging Face": "https://apply.workable.com/huggingface/",
+      "HumanSignal": "https://job-boards.greenhouse.io/humansignal",
+      "Iambic Therapeutics": "https://jobs.ashbyhq.com/iambic-therapeutics",
+      "IBM": "https://www.ibm.com/careers/search",
+      "Ichor": "https://fa-eovh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs?location=Singapore&locationId=300000000398032&locationLevel=country&mode=location",
+      "iMerit": "https://imerit.ai/careers-listing/",
+      "Inferact": "https://jobs.ashbyhq.com/inferact",
+      "Inngest": "https://jobs.ashbyhq.com/inngest",
+      "Insilico Medicine": "https://insilico.com/careers",
+      "Intel": "https://intel.wd1.myworkdayjobs.com/External",
+      "Intelligence": "https://jobs.ashbyhq.com/intelligence",
+      "Intrinsic": "https://job-boards.greenhouse.io/intrinsicrobotics",
+      "Invisible Technologies": "https://job-boards.greenhouse.io/invisibletech",
+      "IREN": "https://iren.com/company/careers",
+      "Isomorphic Labs": "https://job-boards.greenhouse.io/isomorphiclabs",
+      "JD.com": "https://zhaopin.jd.com/web/job/job_info_list/3?jobSearch=&jobTypeJson=&workCityJson=&dCode=",
+      "JFrog": "https://join.jfrog.com/positions/",
+      "KLA": "https://kla.wd1.myworkdayjobs.com/Search",
+      "Kodiak": "https://job-boards.greenhouse.io/kodiak",
+      "Krea": "https://jobs.ashbyhq.com/krea",
+      "Kuaishou Technology": "https://zhaopin.kuaishou.cn/#/official/social/?workLocationCode=domestic",
+      "Labelbox": "https://job-boards.greenhouse.io/labelbox",
+      "Lam Research": "https://careers.lamresearch.com/careers?start=0&sort_by=timestamp&filter_rmk_location=singapore",
+      "Lambda": "https://jobs.ashbyhq.com/lambda",
+      "Laminar": "https://www.ycombinator.com/companies/laminar/jobs",
+      "LandingAI": "https://landing.ai/careers",
+      "LangChain": "https://www.langchain.com/careers",
+      "Langfuse": "https://langfuse.com/careers",
+      "LastMile AI": "https://lastmileai.dev/about#careers",
+      "Latent Labs": "https://jobs.ashbyhq.com/latentlabs",
+      "LEGO": "https://www.lego.com/en-gb/careers/search?country=80938777cac5440fab50d729f9634969&locale=en-gb",
+      "Legora": "https://jobs.ashbyhq.com/legora",
+      "Letta": "https://jobs.ashbyhq.com/letta",
+      "LG AI Research": "https://www.lgresearch.ai/careers",
+      "Lightly": "https://www.lightly.ai/careers",
+      "Lightmatter": "https://job-boards.greenhouse.io/lightmatter",
+      "Lila Sciences": "https://job-boards.greenhouse.io/lilasciences",
+      "Lindy": "https://www.lindy.ai/careers",
+      "Liquid AI": "https://jobs.ashbyhq.com/liquid-ai",
+      "LiteLLM": "https://jobs.ashbyhq.com/litellm",
+      "LiveKit": "https://livekit.com/careers",
+      "LlamaIndex": "https://www.llamaindex.ai/careers",
+      "LLM Stats": "https://www.ycombinator.com/companies/llm-stats/jobs",
+      "Lovable": "https://job-boards.greenhouse.io/lovable",
+      "Luma AI": "https://jobs.ashbyhq.com/lumaai",
+      "Luminance": "https://apply.workable.com/luminance-1/",
+      "Lunary": "https://lunaryai.notion.site/Careers-80a7d1bc4678479d8e05264c79c06fa1",
+      "Magic": "https://jobs.ashbyhq.com/magic.dev",
+      "Manus": "https://careers.manus.im/en/jobs",
+      "Marvell": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers",
+      "Mastra": "https://jobs.ashbyhq.com/Mastra",
+      "Maxim AI": "https://www.getmaxim.ai/careers",
+      "MediaTek": "https://careers.mediatek.com/en/jobs?locations=0000009296",
+      "Meituan": "https://careers.keeta-global.com/jobs",
+      "Menlo Research": "https://jobs.ashbyhq.com/menlo",
+      "Mercor": "https://jobs.ashbyhq.com/mercor",
+      "Meta": "https://www.metacareers.com/jobsearch/?sort_by_new=true&roles[0]=Full%20time%20employment&offices[0]=Singapore",
+      "Micron": "https://careers.micron.com/careers?start=0&location=Singapore&pid=42539499&sort_by=timestamp&filter_include_remote=1",
+      "Microsoft": "https://apply.careers.microsoft.com/careers?start=0&location=Singapore%2C+Singapore%2C+Singapore&pid=1970393556924016&sort_by=timestamp&filter_include_remote=1",
+      "Midjourney": "https://jobs.ashbyhq.com/midjourney",
+      "MiniMax": "https://vrfi1sk8a0.jobs.feishu.cn/index/?keywords=&category=&location=CT_163&project=&type=&job_hot_flag=&current=1&limit=10&functionCategory=&tag=",
+      "Mirage": "https://jobs.ashbyhq.com/mirage",
+      "Mistral AI": "https://jobs.ashbyhq.com/mistral.ai",
+      "Modal": "https://modal.com/company",
+      "ModelML": "https://app.nodi.global/company/Model%20ML",
+      "Modular": "https://jobs.gem.com/modular",
+      "MongoDB": "https://www.mongodb.com/company/careers/see-jobs",
+      "Moonshot AI": "https://careers.kimi.ai/",
+      "Moonvalley": "https://www.moonvalley.com/careers",
+      "Moore Threads": "https://www.mthreads.com/jobs",
+      "Mythic": "https://jobs.lever.co/mythic-ai.com",
+      "Nabla": "https://jobs.ashbyhq.com/nabla",
+      "Nabla Bio": "https://jobs.gem.com/nabla-bio",
+      "NAVER": "https://recruit.navercorp.com/rcrt/list.do",
+      "Nebius": "https://careers.nebius.com/",
+      "NeoCognition": "https://jobs.ashbyhq.com/neocognition",
+      "Neros": "https://job-boards.greenhouse.io/nerostechnologies",
+      "Nestria AI": "https://www.nestria.ai/careers",
+      "Netflix": "https://explore.jobs.netflix.net/careers?location=Singapore&domain=netflix.com&sort_by=new&triggerGoButton=false",
+      "New Relic": "https://job-boards.greenhouse.io/newrelic",
+      "NexGen Cloud": "https://job-boards.greenhouse.io/nexgencloud",
+      "Nomic AI": "https://jobs.ashbyhq.com/nomic.ai",
+      "Northern Data": "https://northerndata.wd3.myworkdayjobs.com/en-US/NorthernDataCareers",
+      "Notion": "https://www.notion.com/careers",
+      "Nous Research": "https://jobs.ashbyhq.com/nousresearch",
+      "Nova": "https://www.novami.com/results/?freetext=&location=singapore",
+      "Nscale": "https://job-boards.greenhouse.io/nscaleoperationsukltd",
+      "NVIDIA": "https://jobs.nvidia.com/careers?start=0&location=Singapore&pid=893396261078&sort_by=timestamp&filter_include_remote=1&filter_include_relocation=0",
+      "Odyssey": "https://jobs.ashbyhq.com/odysseyml",
+      "Okareo": "https://wellfound.com/company/okareo/jobs",
+      "Ollama": "https://jobs.ashbyhq.com/ollama",
+      "Onto Innovation": "https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers?locations=01520ce9380501b4a44dd1699012c01b",
+      "OpenAI": "https://jobs.ashbyhq.com/openai",
+      "Openbenchmarks": "https://www.ycombinator.com/companies/openbenchmarks/jobs",
+      "OpenEvidence": "https://open-evidence.com/careers/",
+      "OpenRouter": "https://openrouter.ai/careers",
+      "Oracle": "https://careers.oracle.com/en/sites/jobsearch/jobs?location=Singapore&locationId=300000000149226&locationLevel=country&mode=location&sortBy=POSTING_DATES_DESC",
+      "Orbital Industries": "https://jobs.ashbyhq.com/orbitalindustries",
+      "Orkes": "https://job-boards.greenhouse.io/orkes",
+      "Owkin": "https://jobs.ashbyhq.com/owkin",
+      "Parallel Domain": "https://jobs.lever.co/paralleldomain",
+      "Parloa": "https://jobs.ashbyhq.com/parloa",
+      "Patronus AI": "https://job-boards.greenhouse.io/patronusaiinc",
+      "Periodic Labs": "https://jobs.ashbyhq.com/periodic-labs",
+      "Perplexity": "https://jobs.ashbyhq.com/perplexity",
+      "Phonely": "https://www.phonely.ai/careers",
+      "Photoroom": "https://jobs.ashbyhq.com/photoroom",
+      "Physical Intelligence": "https://jobs.ashbyhq.com/physicalintelligence",
+      "Pika": "https://jobs.ashbyhq.com/pika",
+      "PolyAI": "https://job-boards.greenhouse.io/polyai",
+      "Poolside": "https://jobs.ashbyhq.com/poolside",
+      "Positron": "https://www.positron.ai/careers",
+      "Prefect": "https://jobs.ashbyhq.com/prefect",
+      "Prime Intellect": "https://jobs.ashbyhq.com/PrimeIntellect",
+      "Profluent": "https://job-boards.greenhouse.io/profluent",
+      "PromptLayer": "https://www.promptlayer.com/careers/",
+      "PT Adaro Andalan Indonesia Tbk": "https://adarocareer.com/Home/job_list/2",
+      "PT Alamtri Resources Indonesia Tbk": "https://alamtricareer.com/Home/job_list/2",
+      "PT Cisadane Sawit Raya Tbk": "https://csr.co.id/careers/job-vacancies",
+      "PT Darma Henwa Tbk": "https://career.ptdh.co.id/",
+      "PT Janu Putra Sejahtera Tbk": "https://www.januputrasejahtera.com/karir",
+      "PT Japfa Comfeed Indonesia Tbk": "https://japfa.wd102.myworkdayjobs.com/id-ID/External",
+      "PT Malindo Feedmill Tbk": "https://www.malindofeedmill.com/career-2/",
+      "PT Mandiri Herindo Adiperkasa Tbk": "https://mha.co.id/career",
+      "PT Pulau Subur Tbk": "https://www.pulausubur.com/Karir.htm",
+      "PT Resource Alam Indonesia Tbk": "https://career.raintbk.com/career/joblists",
+      "PT Sumber Tani Agung Resources Tbk": "https://recruitment-new.talenta.co/pt-sumber-tani-agung-resources-tbk-0",
+      "Pydantic": "https://pydantic.dev/about#join-the-team",
+      "Qualcomm": "https://careers.qualcomm.com/careers?start=0&location=Singapore&pid=446719493143&sort_by=distance&filter_include_remote=0&filter_include_relocation=0",
+      "Qwen": "https://talent.alibaba.com/off-campus/position-list?&circleCodes=80278",
+      "Radiant": "https://jobs.ashbyhq.com/radiant",
+      "Radical AI": "https://app.nodi.global/company/radical%20ai",
+      "Ragas": "https://www.ragas.io/careers",
+      "Rain AI": "https://rain.ai/careers",
+      "Raindrop AI": "https://jobs.ashbyhq.com/Raindrop",
+      "Rebellions": "https://rebellions.ai/careers/",
+      "Recursion": "https://job-boards.greenhouse.io/recursionpharmaceuticals",
+      "Reddit": "https://job-boards.greenhouse.io/reddit",
+      "Reflection AI": "https://jobs.ashbyhq.com/reflectionai",
+      "Regie.ai": "https://job-boards.greenhouse.io/regie",
+      "Relae": "https://job-boards.greenhouse.io/relae",
+      "Relation Therapeutics": "https://jobs.ashbyhq.com/relationrx",
+      "Relevance AI": "https://jobs.ashbyhq.com/relevanceai",
+      "Replit": "https://jobs.ashbyhq.com/replit",
+      "Resaro": "https://careers.resaro.ai/jobs",
+      "Resolution": "https://jobs.ashbyhq.com/resolution",
+      "Respan": "https://www.ycombinator.com/companies/respan/jobs",
+      "Retell AI": "https://jobs.ashbyhq.com/retell-ai",
+      "Ricursive Intelligence": "https://jobs.ashbyhq.com/Ricursive%20Intelligence",
+      "Rise Data Labs": "https://apply.workable.com/rise-data-labs/",
+      "Roboflow": "https://jobs.ashbyhq.com/roboflow",
+      "Rogo": "https://jobs.ashbyhq.com/rogo",
+      "RunPod": "https://jobs.ashbyhq.com/runpod",
+      "Runway": "https://jobs.ashbyhq.com/runway-ml",
+      "Safe Superintelligence": "https://jobs.ashbyhq.com/ssi",
+      "Sakana AI": "https://sakana.ai/careers/",
+      "Salesforce": "https://www.salesforce.com/company/careers/jobs/?location=Singapore&location=Remote%2C+Singapore&page=1",
+      "SambaNova": "https://job-boards.greenhouse.io/sambanovasystems",
+      "Samsung": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers",
+      "Sanctuary AI": "https://sanctuary.ai/careers/",
+      "SandboxAQ": "https://jobs.ashbyhq.com/sandboxaq",
+      "Sandisk": "https://avature.sandisk.com/Careers/SearchJobs",
+      "SAP": "https://careers.sap.com/search/?q=&locationsearch=Singapore",
+      "Saronic Technologies": "https://jobs.ashbyhq.com/saronic",
+      "Scale AI": "https://job-boards.greenhouse.io/scaleai",
+      "Scaleway": "https://jobs.lever.co/scaleway",
+      "Scorecard": "https://www.scorecard.io/careers",
+      "Seagate": "https://seagatecareers.com/search/?createNewAlert=false&q=&locationsearch=Singapore",
+      "SemiAnalysis": "https://semianalysis.com/semianalysis-careers/",
+      "SenseTime": "https://hr-jobs.sensetime.com/exp/position/list",
+      "Sentry": "https://jobs.ashbyhq.com/sentry",
+      "Serve Robotics": "https://jobs.ashbyhq.com/serverobotics",
+      "Shield AI": "https://jobs.ashbyhq.com/shield",
+      "Sierra": "https://jobs.ashbyhq.com/Sierra",
+      "Silicon Motion": "https://www.siliconmotion.com/company/careers/lists",
+      "SiMa.ai": "https://jobs.jobvite.com/simaai/jobs?nl=0",
+      "Singtel": "https://groupcareers.singtel.com/search/?searchby=location&createNewAlert=false&q=&locationsearch=Singapore",
+      "SK Group": "https://www.skcareers.com/Recruit",
+      "Skild AI": "https://job-boards.greenhouse.io/skildai-careers",
+      "Skydio": "https://www.skydio.com/careers",
+      "Snap": "https://careers.snap.com/jobs",
+      "Sony": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers",
+      "Sourcegraph": "https://job-boards.greenhouse.io/sourcegraph91",
+      "SpAItial": "https://jobs.ashbyhq.com/spaitial",
+      "Stability AI": "https://job-boards.greenhouse.io/stabilityai",
+      "Stack AI": "https://jobs.ashbyhq.com/stack-ai",
+      "StarHub": "https://careers.starhub.com/search/?createNewAlert=false&q=&locationsearch=Singapore",
+      "Stripe": "https://stripe.com/jobs/search",
+      "Suki": "https://job-boards.greenhouse.io/suki",
+      "Suno": "https://jobs.ashbyhq.com/suno",
+      "SuperAnnotate": "https://jobs.lever.co/superannotate",
+      "Surge AI": "https://jobs.ashbyhq.com/surge-ai",
+      "Synthesia": "https://jobs.ashbyhq.com/synthesia",
+      "Temporal": "https://jobs.ashbyhq.com/temporal",
+      "Tencent": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers",
+      "TensorWave": "https://jobs.ashbyhq.com/tensorwave",
+      "Tenstorrent": "https://job-boards.greenhouse.io/tenstorrent",
+      "Teradyne": "https://jobs.teradyne.com/search/?createNewAlert=false&q=&optionsFacetsDD_customfield1=&optionsFacetsDD_dept=",
+      "Terray Therapeutics": "https://www.terraytx.ai/careers",
+      "Thinking Machines": "https://jobs.ashbyhq.com/thinkingmachines",
+      "Together AI": "https://www.together.ai/careers",
+      "Tokyo Electron": "https://tel.wd3.myworkdayjobs.com/en-US/TEL-Careers",
+      "Toloka": "https://toloka.ai/careers",
+      "Toshiba TEC": "https://www.toshibatec.com.sg/career/",
+      "TrueFoundry": "https://app.careerpuck.com/job-board/truefoundry",
+      "turbopuffer": "https://jobs.ashbyhq.com/turbopuffer",
+      "Twelve Labs": "https://www.twelvelabs.io/careers",
+      "Ultralytics": "https://jobs.ashbyhq.com/ultralytics",
+      "Unconventional AI": "https://job-boards.greenhouse.io/unconventionalinc",
+      "Union.ai": "https://jobs.ashbyhq.com/Union",
+      "Unitree": "https://www.unitree.com/position/",
+      "Vals AI": "https://jobs.ashbyhq.com/vals-ai",
+      "Vapi": "https://vapi.ai/careers",
+      "Verda": "https://verda.com/jobs",
+      "Vertiv": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
+      "Viam": "https://job-boards.greenhouse.io/viamrobotics",
+      "Voltage Park": "https://voltagepark.com/careers",
+      "Voxel51": "https://voxel51.com/careers",
+      "Vultr": "https://jobs.ashbyhq.com/vultr",
+      "Waabi": "https://jobs.lever.co/waabi",
+      "Waymo": "https://job-boards.greenhouse.io/waymo",
+      "Wayve": "https://jobs.ashbyhq.com/wayve",
+      "Western Digital": "https://careers.smartrecruiters.com/WesternDigital",
+      "World Labs": "https://jobs.ashbyhq.com/worldlabs",
+      "Writer": "https://jobs.ashbyhq.com/writer",
+      "xAI": "https://www.spacex.com/careers/jobs",
+      "Xaira Therapeutics": "https://job-boards.greenhouse.io/xairatherapeutics",
+      "XBOW": "https://jobs.ashbyhq.com/xbowcareers",
+      "Xiaohongshu": "https://job.xiaohongshu.com/social/position?positionName=",
+      "Xiaomi": "https://xiaomi.jobs.f.mioffice.cn/global/?location=CT_163&project=&type=&job_hot_flag=&current=1&limit=10&functionCategory=&tag=",
+      "Zhipu AI": "https://app.mokahr.com/social-recruitment/zphz/148983?locale=zh-CN#/jobs?page=1&anchorName=jobsList",
+      "Zipline": "https://job-boards.greenhouse.io/flyzipline"
+    },
+    "ecosystem_categories": [
+      "Agriculture",
+      "Artificial Intelligence",
+      "Cloud & Data Centres",
+      "Consumer Electronics",
+      "Digital Advertising",
+      "Digital Commerce",
+      "Energy",
+      "Financial Services",
+      "Media & Entertainment",
+      "Semiconductors",
+      "Telecommunications",
+      "Transportation"
+    ],
+    "employer_ecosystems": {
+      "01.AI": [
+        "Artificial Intelligence"
+      ],
+      "11x": [
+        "Artificial Intelligence"
+      ],
+      "1X": [
+        "Artificial Intelligence"
+      ],
+      "AAON": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence"
+      ],
+      "Abridge": [
+        "Artificial Intelligence"
+      ],
+      "ACM Research": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Adobe": [
+        "Artificial Intelligence"
+      ],
+      "AE Studio": [
+        "Artificial Intelligence"
+      ],
+      "Agile Robots": [
+        "Artificial Intelligence"
+      ],
+      "Agility Robotics": [
+        "Artificial Intelligence"
+      ],
+      "Airfoil": [
+        "Artificial Intelligence"
+      ],
+      "AIUC": [
+        "Artificial Intelligence",
+        "Financial Services"
+      ],
+      "Aleph Alpha": [
+        "Artificial Intelligence"
+      ],
+      "Alibaba Group": [
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Digital Commerce"
+      ],
+      "Amazon": [
+        "Digital Commerce",
+        "Cloud & Data Centres",
+        "Digital Advertising",
+        "Media & Entertainment",
+        "Artificial Intelligence",
+        "Semiconductors",
+        "Transportation"
+      ],
+      "Ambience Healthcare": [
+        "Artificial Intelligence"
+      ],
+      "AMD": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "AMI Labs": [
+        "Artificial Intelligence"
+      ],
+      "Anaconda": [
+        "Artificial Intelligence"
+      ],
+      "Andon Labs": [
+        "Artificial Intelligence"
+      ],
+      "Anduril": [
+        "Artificial Intelligence"
+      ],
+      "Ant Group": [
+        "Artificial Intelligence",
+        "Financial Services"
+      ],
+      "Anthropic": [
+        "Artificial Intelligence"
+      ],
+      "ANYbotics": [
+        "Artificial Intelligence"
+      ],
+      "Anyscale": [
+        "Artificial Intelligence"
+      ],
+      "Appen": [
+        "Artificial Intelligence"
+      ],
+      "Apple": [
+        "Consumer Electronics",
+        "Media & Entertainment",
+        "Telecommunications",
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Digital Advertising"
+      ],
+      "Applied Digital": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Applied Intuition": [
+        "Transportation",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Applied Materials": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Apptronik": [
+        "Artificial Intelligence"
+      ],
+      "Arcade": [
+        "Artificial Intelligence"
+      ],
+      "Arcadia Science": [
+        "Artificial Intelligence"
+      ],
+      "Arcee AI": [
+        "Artificial Intelligence"
+      ],
+      "Arena": [
+        "Artificial Intelligence"
+      ],
+      "Arize AI": [
+        "Artificial Intelligence"
+      ],
+      "Arthur AI": [
+        "Artificial Intelligence"
+      ],
+      "Artificial Analysis": [
+        "Artificial Intelligence"
+      ],
+      "Artisan": [
+        "Artificial Intelligence"
+      ],
+      "Atoms": [
+        "Artificial Intelligence"
+      ],
+      "Augment Code": [
+        "Artificial Intelligence"
+      ],
+      "Aurora": [
+        "Transportation",
+        "Artificial Intelligence"
+      ],
+      "Axelera AI": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Baichuan AI": [
+        "Artificial Intelligence"
+      ],
+      "Baidu": [
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Digital Advertising"
+      ],
+      "Basecamp Research": [
+        "Artificial Intelligence"
+      ],
+      "Baseten": [
+        "Artificial Intelligence"
+      ],
+      "Beam": [
+        "Artificial Intelligence"
+      ],
+      "Bioptimus": [
+        "Artificial Intelligence"
+      ],
+      "Biren Technology": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Black Forest Labs": [
+        "Artificial Intelligence"
+      ],
+      "Bland AI": [
+        "Artificial Intelligence"
+      ],
+      "Boltz": [
+        "Artificial Intelligence"
+      ],
+      "Boundary": [
+        "Artificial Intelligence"
+      ],
+      "Braintrust": [
+        "Artificial Intelligence"
+      ],
+      "Bright Data": [
+        "Artificial Intelligence"
+      ],
+      "Bright Machines": [
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Semiconductors"
+      ],
+      "Broadcom": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Browserbase": [
+        "Artificial Intelligence"
+      ],
+      "ByteDance": [
+        "Artificial Intelligence",
+        "Digital Advertising",
+        "Media & Entertainment"
+      ],
+      "Cambricon": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Canva": [
+        "Media & Entertainment"
+      ],
+      "Cartesia": [
+        "Artificial Intelligence"
+      ],
+      "Cerebras": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Chai Discovery": [
+        "Artificial Intelligence"
+      ],
+      "Character.AI": [
+        "Artificial Intelligence",
+        "Media & Entertainment"
+      ],
+      "Chemify": [
+        "Artificial Intelligence"
+      ],
+      "Civitai": [
+        "Artificial Intelligence"
+      ],
+      "Clay": [
+        "Artificial Intelligence"
+      ],
+      "ClearML": [
+        "Artificial Intelligence"
+      ],
+      "Cloudflare": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence"
+      ],
+      "CloudsineAI": [
+        "Artificial Intelligence"
+      ],
+      "CodeRabbit": [
+        "Artificial Intelligence"
+      ],
+      "Cognition": [
+        "Artificial Intelligence"
+      ],
+      "Cohere": [
+        "Artificial Intelligence"
+      ],
+      "Comet": [
+        "Artificial Intelligence"
+      ],
+      "Composio": [
+        "Artificial Intelligence"
+      ],
+      "Concordia AI": [
+        "Artificial Intelligence"
+      ],
+      "Confident AI": [
+        "Artificial Intelligence"
+      ],
+      "CopilotKit": [
+        "Artificial Intelligence"
+      ],
+      "Coralogix": [
+        "Artificial Intelligence"
+      ],
+      "CoreWeave": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Coval": [
+        "Artificial Intelligence"
+      ],
+      "Cradle": [
+        "Artificial Intelligence"
+      ],
+      "Cresta": [
+        "Artificial Intelligence"
+      ],
+      "CrewAI": [
+        "Artificial Intelligence"
+      ],
+      "Crusoe": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Energy"
+      ],
+      "Cursor": [
+        "Artificial Intelligence"
+      ],
+      "CuspAI": [
+        "Artificial Intelligence"
+      ],
+      "d-Matrix": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "DagsHub": [
+        "Artificial Intelligence"
+      ],
+      "Daily": [
+        "Artificial Intelligence"
+      ],
+      "Databricks": [
+        "Artificial Intelligence"
+      ],
+      "Datadog": [
+        "Artificial Intelligence"
+      ],
+      "Dataloop": [
+        "Artificial Intelligence"
+      ],
+      "Decagon": [
+        "Artificial Intelligence"
+      ],
+      "DeepInfra": [
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Semiconductors"
+      ],
+      "DeepSeek": [
+        "Artificial Intelligence"
+      ],
+      "Dell": [
+        "Cloud & Data Centres"
+      ],
+      "Descript": [
+        "Media & Entertainment"
+      ],
+      "Dexterity": [
+        "Artificial Intelligence"
+      ],
+      "DFSX": [
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Diffbot": [
+        "Artificial Intelligence"
+      ],
+      "Dify": [
+        "Artificial Intelligence"
+      ],
+      "Diligent Robotics": [
+        "Artificial Intelligence"
+      ],
+      "Discord": [
+        "Media & Entertainment"
+      ],
+      "Discovery Loop": [
+        "Artificial Intelligence"
+      ],
+      "Docker": [
+        "Artificial Intelligence"
+      ],
+      "Dosu": [
+        "Artificial Intelligence"
+      ],
+      "Duality AI": [
+        "Artificial Intelligence"
+      ],
+      "Dust": [
+        "Artificial Intelligence"
+      ],
+      "Dynatrace": [
+        "Artificial Intelligence"
+      ],
+      "E2B": [
+        "Artificial Intelligence"
+      ],
+      "Eaton": [
+        "Cloud & Data Centres"
+      ],
+      "Edison Scientific": [
+        "Artificial Intelligence"
+      ],
+      "Element Labs": [
+        "Artificial Intelligence"
+      ],
+      "ElevenLabs": [
+        "Artificial Intelligence"
+      ],
+      "EliseAI": [
+        "Artificial Intelligence"
+      ],
+      "EnCharge AI": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Encord": [
+        "Artificial Intelligence"
+      ],
+      "Etched": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Eudia": [
+        "Artificial Intelligence"
+      ],
+      "Evident Machines": [
+        "Artificial Intelligence"
+      ],
+      "Evidently AI": [
+        "Artificial Intelligence"
+      ],
+      "Exa": [
+        "Artificial Intelligence"
+      ],
+      "Factory": [
+        "Artificial Intelligence"
+      ],
+      "fal": [
+        "Artificial Intelligence"
+      ],
+      "Fiddler AI": [
+        "Artificial Intelligence"
+      ],
+      "Field AI": [
+        "Artificial Intelligence"
+      ],
+      "Figure AI": [
+        "Artificial Intelligence"
+      ],
+      "Firecrawl": [
+        "Artificial Intelligence"
+      ],
+      "Fireworks": [
+        "Artificial Intelligence"
+      ],
+      "Fiscal.ai": [
+        "Financial Services",
+        "Artificial Intelligence"
+      ],
+      "Freed": [
+        "Artificial Intelligence"
+      ],
+      "Frencken": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "FuriosaAI": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Gamma": [
+        "Artificial Intelligence"
+      ],
+      "Gecko Robotics": [
+        "Artificial Intelligence"
+      ],
+      "General Intuition": [
+        "Artificial Intelligence"
+      ],
+      "Generalist AI": [
+        "Artificial Intelligence"
+      ],
+      "Generate:Biomedicines": [
+        "Artificial Intelligence"
+      ],
+      "Genesis AI": [
+        "Artificial Intelligence"
+      ],
+      "Genesis Molecular AI": [
+        "Artificial Intelligence"
+      ],
+      "GitLab": [
+        "Artificial Intelligence"
+      ],
+      "Glean": [
+        "Artificial Intelligence"
+      ],
+      "GlobalFoundries": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "GMI Cloud": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Goodfire": [
+        "Artificial Intelligence"
+      ],
+      "Google": [
+        "Digital Advertising",
+        "Cloud & Data Centres",
+        "Media & Entertainment",
+        "Consumer Electronics",
+        "Artificial Intelligence",
+        "Semiconductors",
+        "Telecommunications"
+      ],
+      "Grafana Labs": [
+        "Artificial Intelligence"
+      ],
+      "Granola": [
+        "Artificial Intelligence"
+      ],
+      "Graphcore": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Guild": [
+        "Artificial Intelligence"
+      ],
+      "H Company": [
+        "Artificial Intelligence"
+      ],
+      "Hadrian": [
+        "Artificial Intelligence"
+      ],
+      "Harvey": [
+        "Artificial Intelligence"
+      ],
+      "Hatchet": [
+        "Artificial Intelligence"
+      ],
+      "Hebbia": [
+        "Artificial Intelligence",
+        "Financial Services"
+      ],
+      "HeyGen": [
+        "Artificial Intelligence",
+        "Media & Entertainment"
+      ],
+      "Hippocratic AI": [
+        "Artificial Intelligence"
+      ],
+      "Honeycomb": [
+        "Artificial Intelligence"
+      ],
+      "HoneyHive": [
+        "Artificial Intelligence"
+      ],
+      "HP": [
+        "Consumer Electronics",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Huawei": [
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Consumer Electronics",
+        "Semiconductors",
+        "Telecommunications"
+      ],
+      "Hugging Face": [
+        "Artificial Intelligence"
+      ],
+      "HumanSignal": [
+        "Artificial Intelligence"
+      ],
+      "Iambic Therapeutics": [
+        "Artificial Intelligence"
+      ],
+      "IBM": [
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Ichor": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "iMerit": [
+        "Artificial Intelligence"
+      ],
+      "Inferact": [
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Semiconductors"
+      ],
+      "Inngest": [
+        "Artificial Intelligence"
+      ],
+      "Insilico Medicine": [
+        "Artificial Intelligence"
+      ],
+      "Intel": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Consumer Electronics"
+      ],
+      "Intelligence": [
+        "Artificial Intelligence"
+      ],
+      "Intrinsic": [
+        "Artificial Intelligence"
+      ],
+      "Invisible Technologies": [
+        "Artificial Intelligence"
+      ],
+      "IREN": [
+        "Cloud & Data Centres",
+        "Energy",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Isomorphic Labs": [
+        "Artificial Intelligence"
+      ],
+      "JD.com": [
+        "Artificial Intelligence",
+        "Digital Commerce"
+      ],
+      "JFrog": [
+        "Artificial Intelligence"
+      ],
+      "KLA": [
+        "Semiconductors",
+        "Cloud & Data Centres",
+        "Artificial Intelligence"
+      ],
+      "Kodiak": [
+        "Transportation",
+        "Artificial Intelligence"
+      ],
+      "Krea": [
+        "Artificial Intelligence"
+      ],
+      "Kuaishou Technology": [
+        "Artificial Intelligence",
+        "Digital Advertising",
+        "Media & Entertainment"
+      ],
+      "Labelbox": [
+        "Artificial Intelligence"
+      ],
+      "Lam Research": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Lambda": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Laminar": [
+        "Artificial Intelligence"
+      ],
+      "LandingAI": [
+        "Artificial Intelligence"
+      ],
+      "LangChain": [
+        "Artificial Intelligence"
+      ],
+      "Langfuse": [
+        "Artificial Intelligence"
+      ],
+      "LastMile AI": [
+        "Artificial Intelligence"
+      ],
+      "Latent Labs": [
+        "Artificial Intelligence"
+      ],
+      "LEGO": [
+        "Media & Entertainment"
+      ],
+      "Legora": [
+        "Artificial Intelligence"
+      ],
+      "Letta": [
+        "Artificial Intelligence"
+      ],
+      "LG AI Research": [
+        "Artificial Intelligence"
+      ],
+      "Lightly": [
+        "Artificial Intelligence"
+      ],
+      "Lightmatter": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Lila Sciences": [
+        "Artificial Intelligence"
+      ],
+      "Lindy": [
+        "Artificial Intelligence"
+      ],
+      "Liquid AI": [
+        "Artificial Intelligence"
+      ],
+      "LiteLLM": [
+        "Artificial Intelligence"
+      ],
+      "LiveKit": [
+        "Artificial Intelligence"
+      ],
+      "LlamaIndex": [
+        "Artificial Intelligence"
+      ],
+      "LLM Stats": [
+        "Artificial Intelligence"
+      ],
+      "Lovable": [
+        "Artificial Intelligence"
+      ],
+      "Luma AI": [
+        "Artificial Intelligence"
+      ],
+      "Luminance": [
+        "Artificial Intelligence"
+      ],
+      "Lunary": [
+        "Artificial Intelligence"
+      ],
+      "Magic": [
+        "Artificial Intelligence"
+      ],
+      "Manus": [
+        "Artificial Intelligence"
+      ],
+      "Marvell": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Mastra": [
+        "Artificial Intelligence"
+      ],
+      "Maxim AI": [
+        "Artificial Intelligence"
+      ],
+      "MediaTek": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Meituan": [
+        "Artificial Intelligence",
+        "Digital Commerce"
+      ],
+      "Menlo Research": [
+        "Artificial Intelligence"
+      ],
+      "Mercor": [
+        "Artificial Intelligence"
+      ],
+      "Meta": [
+        "Digital Advertising",
+        "Media & Entertainment",
+        "Consumer Electronics",
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Semiconductors"
+      ],
+      "Micron": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Microsoft": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Consumer Electronics",
+        "Media & Entertainment",
+        "Digital Advertising",
+        "Semiconductors"
+      ],
+      "Midjourney": [
+        "Artificial Intelligence"
+      ],
+      "MiniMax": [
+        "Artificial Intelligence"
+      ],
+      "Mirage": [
+        "Artificial Intelligence"
+      ],
+      "Mistral AI": [
+        "Artificial Intelligence"
+      ],
+      "Modal": [
+        "Artificial Intelligence"
+      ],
+      "ModelML": [
+        "Artificial Intelligence",
+        "Financial Services"
+      ],
+      "Modular": [
+        "Artificial Intelligence"
+      ],
+      "MongoDB": [
+        "Artificial Intelligence"
+      ],
+      "Moonshot AI": [
+        "Artificial Intelligence"
+      ],
+      "Moonvalley": [
+        "Artificial Intelligence",
+        "Media & Entertainment"
+      ],
+      "Moore Threads": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Mythic": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Nabla": [
+        "Artificial Intelligence"
+      ],
+      "Nabla Bio": [
+        "Artificial Intelligence"
+      ],
+      "NAVER": [
+        "Artificial Intelligence",
+        "Digital Advertising",
+        "Digital Commerce"
+      ],
+      "Nebius": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "NeoCognition": [
+        "Artificial Intelligence"
+      ],
+      "Neros": [
+        "Artificial Intelligence"
+      ],
+      "Nestria AI": [
+        "Artificial Intelligence"
+      ],
+      "Netflix": [
+        "Media & Entertainment"
+      ],
+      "New Relic": [
+        "Artificial Intelligence"
+      ],
+      "NexGen Cloud": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Nomic AI": [
+        "Artificial Intelligence"
+      ],
+      "Northern Data": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Notion": [
+        "Artificial Intelligence"
+      ],
+      "Nous Research": [
+        "Artificial Intelligence"
+      ],
+      "Nova": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Nscale": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "NVIDIA": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Consumer Electronics"
+      ],
+      "Odyssey": [
+        "Artificial Intelligence"
+      ],
+      "Okareo": [
+        "Artificial Intelligence"
+      ],
+      "Ollama": [
+        "Artificial Intelligence"
+      ],
+      "Onto Innovation": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "OpenAI": [
+        "Artificial Intelligence"
+      ],
+      "Openbenchmarks": [
+        "Artificial Intelligence"
+      ],
+      "OpenEvidence": [
+        "Artificial Intelligence"
+      ],
+      "OpenRouter": [
+        "Artificial Intelligence"
+      ],
+      "Oracle": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Orbital Industries": [
+        "Artificial Intelligence"
+      ],
+      "Orkes": [
+        "Artificial Intelligence"
+      ],
+      "Owkin": [
+        "Artificial Intelligence"
+      ],
+      "Parallel Domain": [
+        "Artificial Intelligence"
+      ],
+      "Parloa": [
+        "Artificial Intelligence"
+      ],
+      "Patronus AI": [
+        "Artificial Intelligence"
+      ],
+      "Periodic Labs": [
+        "Artificial Intelligence"
+      ],
+      "Perplexity": [
+        "Artificial Intelligence"
+      ],
+      "Phonely": [
+        "Artificial Intelligence"
+      ],
+      "Photoroom": [
+        "Artificial Intelligence"
+      ],
+      "Physical Intelligence": [
+        "Artificial Intelligence"
+      ],
+      "Pika": [
+        "Artificial Intelligence"
+      ],
+      "PolyAI": [
+        "Artificial Intelligence"
+      ],
+      "Poolside": [
+        "Artificial Intelligence"
+      ],
+      "Positron": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Prefect": [
+        "Artificial Intelligence"
+      ],
+      "Prime Intellect": [
+        "Artificial Intelligence"
+      ],
+      "Profluent": [
+        "Artificial Intelligence"
+      ],
+      "PromptLayer": [
+        "Artificial Intelligence"
+      ],
+      "PT Adaro Andalan Indonesia Tbk": [
+        "Energy"
+      ],
+      "PT Alamtri Resources Indonesia Tbk": [
+        "Energy"
+      ],
+      "PT Cisadane Sawit Raya Tbk": [
+        "Agriculture"
+      ],
+      "PT Darma Henwa Tbk": [
+        "Energy"
+      ],
+      "PT Janu Putra Sejahtera Tbk": [
+        "Agriculture"
+      ],
+      "PT Japfa Comfeed Indonesia Tbk": [
+        "Agriculture"
+      ],
+      "PT Malindo Feedmill Tbk": [
+        "Agriculture"
+      ],
+      "PT Mandiri Herindo Adiperkasa Tbk": [
+        "Energy",
+        "Transportation"
+      ],
+      "PT Pulau Subur Tbk": [
+        "Agriculture"
+      ],
+      "PT Resource Alam Indonesia Tbk": [
+        "Energy"
+      ],
+      "PT Sumber Tani Agung Resources Tbk": [
+        "Agriculture"
+      ],
+      "Pydantic": [
+        "Artificial Intelligence"
+      ],
+      "Qualcomm": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Consumer Electronics"
+      ],
+      "Qwen": [
+        "Artificial Intelligence"
+      ],
+      "Radiant": [
+        "Energy"
+      ],
+      "Radical AI": [
+        "Artificial Intelligence"
+      ],
+      "Ragas": [
+        "Artificial Intelligence"
+      ],
+      "Rain AI": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Raindrop AI": [
+        "Artificial Intelligence"
+      ],
+      "Rebellions": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Recursion": [
+        "Artificial Intelligence"
+      ],
+      "Reddit": [
+        "Artificial Intelligence",
+        "Digital Advertising"
+      ],
+      "Reflection AI": [
+        "Artificial Intelligence"
+      ],
+      "Regie.ai": [
+        "Artificial Intelligence"
+      ],
+      "Relae": [
+        "Artificial Intelligence",
+        "Energy"
+      ],
+      "Relation Therapeutics": [
+        "Artificial Intelligence"
+      ],
+      "Relevance AI": [
+        "Artificial Intelligence"
+      ],
+      "Replit": [
+        "Artificial Intelligence"
+      ],
+      "Resaro": [
+        "Artificial Intelligence"
+      ],
+      "Resolution": [
+        "Artificial Intelligence"
+      ],
+      "Respan": [
+        "Artificial Intelligence"
+      ],
+      "Retell AI": [
+        "Artificial Intelligence"
+      ],
+      "Ricursive Intelligence": [
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Rise Data Labs": [
+        "Artificial Intelligence"
+      ],
+      "Roboflow": [
+        "Artificial Intelligence"
+      ],
+      "Rogo": [
+        "Artificial Intelligence",
+        "Financial Services"
+      ],
+      "RunPod": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Runway": [
+        "Artificial Intelligence"
+      ],
+      "Safe Superintelligence": [
+        "Artificial Intelligence"
+      ],
+      "Sakana AI": [
+        "Artificial Intelligence"
+      ],
+      "Salesforce": [
+        "Artificial Intelligence"
+      ],
+      "SambaNova": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Samsung": [
+        "Consumer Electronics",
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Telecommunications"
+      ],
+      "Sanctuary AI": [
+        "Artificial Intelligence"
+      ],
+      "SandboxAQ": [
+        "Artificial Intelligence"
+      ],
+      "Sandisk": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "SAP": [
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Saronic Technologies": [
+        "Artificial Intelligence"
+      ],
+      "Scale AI": [
+        "Artificial Intelligence"
+      ],
+      "Scaleway": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Scorecard": [
+        "Artificial Intelligence"
+      ],
+      "Seagate": [
+        "Semiconductors",
+        "Cloud & Data Centres",
+        "Artificial Intelligence"
+      ],
+      "SemiAnalysis": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "SenseTime": [
+        "Artificial Intelligence"
+      ],
+      "Sentry": [
+        "Artificial Intelligence"
+      ],
+      "Serve Robotics": [
+        "Artificial Intelligence",
+        "Transportation"
+      ],
+      "Shield AI": [
+        "Artificial Intelligence"
+      ],
+      "Sierra": [
+        "Artificial Intelligence"
+      ],
+      "Silicon Motion": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "SiMa.ai": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Singtel": [
+        "Telecommunications"
+      ],
+      "SK Group": [
+        "Semiconductors",
+        "Energy",
+        "Telecommunications",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Skild AI": [
+        "Artificial Intelligence"
+      ],
+      "Skydio": [
+        "Transportation",
+        "Artificial Intelligence"
+      ],
+      "Snap": [
+        "Artificial Intelligence",
+        "Digital Advertising",
+        "Media & Entertainment"
+      ],
+      "Sony": [
+        "Artificial Intelligence",
+        "Consumer Electronics",
+        "Media & Entertainment",
+        "Semiconductors"
+      ],
+      "Sourcegraph": [
+        "Artificial Intelligence"
+      ],
+      "SpAItial": [
+        "Artificial Intelligence"
+      ],
+      "Stability AI": [
+        "Artificial Intelligence"
+      ],
+      "Stack AI": [
+        "Artificial Intelligence"
+      ],
+      "StarHub": [
+        "Telecommunications",
+        "Media & Entertainment"
+      ],
+      "Stripe": [
+        "Financial Services",
+        "Digital Commerce",
+        "Artificial Intelligence"
+      ],
+      "Suki": [
+        "Artificial Intelligence"
+      ],
+      "Suno": [
+        "Artificial Intelligence",
+        "Media & Entertainment"
+      ],
+      "SuperAnnotate": [
+        "Artificial Intelligence"
+      ],
+      "Surge AI": [
+        "Artificial Intelligence"
+      ],
+      "Synthesia": [
+        "Artificial Intelligence"
+      ],
+      "Temporal": [
+        "Artificial Intelligence"
+      ],
+      "Tencent": [
+        "Media & Entertainment",
+        "Digital Advertising",
+        "Financial Services",
+        "Cloud & Data Centres",
+        "Artificial Intelligence"
+      ],
+      "TensorWave": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Tenstorrent": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Teradyne": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Terray Therapeutics": [
+        "Artificial Intelligence"
+      ],
+      "Thinking Machines": [
+        "Artificial Intelligence"
+      ],
+      "Together AI": [
+        "Artificial Intelligence",
+        "Cloud & Data Centres",
+        "Semiconductors"
+      ],
+      "Tokyo Electron": [
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Cloud & Data Centres"
+      ],
+      "Toloka": [
+        "Artificial Intelligence"
+      ],
+      "Toshiba TEC": [
+        "Semiconductors",
+        "Digital Commerce",
+        "Cloud & Data Centres",
+        "Artificial Intelligence"
+      ],
+      "TrueFoundry": [
+        "Artificial Intelligence"
+      ],
+      "turbopuffer": [
+        "Artificial Intelligence"
+      ],
+      "Twelve Labs": [
+        "Artificial Intelligence"
+      ],
+      "Ultralytics": [
+        "Artificial Intelligence"
+      ],
+      "Unconventional AI": [
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Union.ai": [
+        "Artificial Intelligence"
+      ],
+      "Unitree": [
+        "Artificial Intelligence"
+      ],
+      "Vals AI": [
+        "Artificial Intelligence"
+      ],
+      "Vapi": [
+        "Artificial Intelligence"
+      ],
+      "Verda": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Vertiv": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence"
+      ],
+      "Viam": [
+        "Artificial Intelligence"
+      ],
+      "Voltage Park": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Voxel51": [
+        "Artificial Intelligence"
+      ],
+      "Vultr": [
+        "Cloud & Data Centres",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Waabi": [
+        "Transportation",
+        "Artificial Intelligence"
+      ],
+      "Waymo": [
+        "Transportation",
+        "Artificial Intelligence"
+      ],
+      "Wayve": [
+        "Transportation",
+        "Artificial Intelligence"
+      ],
+      "Western Digital": [
+        "Semiconductors",
+        "Cloud & Data Centres",
+        "Artificial Intelligence"
+      ],
+      "World Labs": [
+        "Artificial Intelligence"
+      ],
+      "Writer": [
+        "Artificial Intelligence"
+      ],
+      "xAI": [
+        "Artificial Intelligence",
+        "Semiconductors",
+        "Cloud & Data Centres",
+        "Digital Advertising"
+      ],
+      "Xaira Therapeutics": [
+        "Artificial Intelligence"
+      ],
+      "XBOW": [
+        "Artificial Intelligence"
+      ],
+      "Xiaohongshu": [
+        "Artificial Intelligence",
+        "Digital Advertising",
+        "Media & Entertainment"
+      ],
+      "Xiaomi": [
+        "Consumer Electronics",
+        "Transportation",
+        "Artificial Intelligence",
+        "Semiconductors"
+      ],
+      "Zhipu AI": [
+        "Artificial Intelligence"
+      ],
+      "Zipline": [
+        "Transportation",
+        "Artificial Intelligence"
+      ]
+    },
+    "supply_chain_categories": [
+      {
+        "layer": "AI Infrastructure",
+        "labels": [
+          "Silicon & Hardware",
+          "Hyperscaler",
+          "Cloud Service Provider",
+          "Neocloud",
+          "Inference"
+        ]
+      },
+      {
+        "layer": "AI Models",
+        "labels": [
+          "Foundation Model",
+          "Model Hub"
+        ]
+      },
+      {
+        "layer": "AI Platform",
+        "labels": [
+          "Agent Framework",
+          "Agent Runtime & Sandboxes",
+          "Tools & Integrations",
+          "Memory & Retrieval",
+          "Data Sourcing & Annotation",
+          "Training & Fine-tuning",
+          "Observability",
+          "Evaluation",
+          "Benchmark",
+          "Safety & Security"
+        ]
+      },
+      {
+        "layer": "AI Applications",
+        "labels": [
+          "Developer Tools",
+          "Enterprise Agents",
+          "Vertical Agents"
+        ]
+      },
+      {
+        "layer": "Non-AI Business",
+        "labels": [
+          "Digital Marketplace",
+          "Digital Advertising",
+          "Digital Entertainment",
+          "Consumer Hardware",
+          "Electronics Hardware",
+          "Business Software",
+          "Data Value Chain",
+          "Consulting",
+          "Digital Payments"
+        ]
+      }
+    ],
+    "role_categories": [
+      "Data Analyst",
+      "Data Engineer",
+      "Data Scientist",
+      "Field Engineer",
+      "Finance: Accounting",
+      "Hardware Engineer",
+      "Hardware Engineer: Backend Manufacturing",
+      "Hardware Engineer: Design",
+      "Hardware Engineer: Design of Facilities",
+      "Hardware Engineer: Frontend Manufacturing",
+      "Hardware Engineer: Generalist",
+      "Industrial Engineer",
+      "Marketing: Brand Marketer",
+      "Marketing: Demand Generator",
+      "Marketing: Field Marketer",
+      "Marketing: Product Marketer",
+      "People Operations: Benefits",
+      "People Operations: Business Partner",
+      "People Operations: Compensation",
+      "People Operations: Compliance",
+      "People Operations: Employee Relations",
+      "People Operations: Exits",
+      "People Operations: Global Mobility",
+      "People Operations: Learning & Development",
+      "People Operations: Onboarding",
+      "People Operations: Payroll",
+      "People Operations: People Systems",
+      "People Operations: Recruiter",
+      "Process Engineer",
+      "Product Manager",
+      "Professional Services: Consultant",
+      "Professional Services: Lawyer",
+      "Program Manager",
+      "Project Engineer",
+      "Project Manager",
+      "Research Engineer",
+      "Safety Engineer",
+      "Sales Engineer",
+      "Sales: Forward Deployed Engineer",
+      "Sales: Partnerships",
+      "Sales: Post-Sale Account Manager",
+      "Sales: Pre-Sale Account Manager",
+      "Sales: Solutions Engineer",
+      "Software Engineer",
+      "Software Engineer: Artificial Intelligence",
+      "Software Engineer: Backend",
+      "Software Engineer: Cybersecurity",
+      "Software Engineer: Firmware",
+      "Software Engineer: Frontend",
+      "Software Engineer: Full Stack",
+      "Software Engineer: Generalist",
+      "Software Engineer: Infrastructure",
+      "Software Engineer: Operating System",
+      "Supply Chain: Logistics & Fulfillment",
+      "Supply Chain: Operations & Order Management",
+      "Supply Chain: Planning & Inventory",
+      "Supply Chain: Procurement & Sourcing",
+      "Supply Chain: Supplier & Vendor Management",
+      "Supply Chain: Trade Compliance & Customs",
+      "Technician: Hardware",
+      "Technician: Software"
+    ],
+    "role_category_groups": [
+      {
+        "layer": "Data Analyst",
+        "roles": [
+          "Data Analyst"
+        ]
+      },
+      {
+        "layer": "Data Scientist",
+        "roles": [
+          "Data Scientist"
+        ]
+      },
+      {
+        "layer": "Engineering",
+        "roles": [
+          "Data Engineer",
+          "Field Engineer",
+          "Hardware Engineer",
+          "Industrial Engineer",
+          "Process Engineer",
+          "Project Engineer",
+          "Research Engineer",
+          "Safety Engineer",
+          "Sales Engineer",
+          "Software Engineer"
+        ]
+      },
+      {
+        "layer": "Finance",
+        "roles": [
+          "Finance: Accounting"
+        ]
+      },
+      {
+        "layer": "Hardware Engineer",
+        "roles": [
+          "Hardware Engineer: Backend Manufacturing",
+          "Hardware Engineer: Design",
+          "Hardware Engineer: Design of Facilities",
+          "Hardware Engineer: Frontend Manufacturing",
+          "Hardware Engineer: Generalist"
+        ]
+      },
+      {
+        "layer": "Marketing",
+        "roles": [
+          "Marketing: Brand Marketer",
+          "Marketing: Demand Generator",
+          "Marketing: Field Marketer",
+          "Marketing: Product Marketer"
+        ]
+      },
+      {
+        "layer": "People Operations",
+        "roles": [
+          "People Operations: Benefits",
+          "People Operations: Business Partner",
+          "People Operations: Compensation",
+          "People Operations: Compliance",
+          "People Operations: Employee Relations",
+          "People Operations: Exits",
+          "People Operations: Global Mobility",
+          "People Operations: Learning & Development",
+          "People Operations: Onboarding",
+          "People Operations: Payroll",
+          "People Operations: People Systems",
+          "People Operations: Recruiter"
+        ]
+      },
+      {
+        "layer": "Product Manager",
+        "roles": [
+          "Product Manager"
+        ]
+      },
+      {
+        "layer": "Professional Services",
+        "roles": [
+          "Professional Services: Consultant",
+          "Professional Services: Lawyer"
+        ]
+      },
+      {
+        "layer": "Program Manager",
+        "roles": [
+          "Program Manager"
+        ]
+      },
+      {
+        "layer": "Project Manager",
+        "roles": [
+          "Project Manager"
+        ]
+      },
+      {
+        "layer": "Sales",
+        "roles": [
+          "Sales: Forward Deployed Engineer",
+          "Sales: Partnerships",
+          "Sales: Post-Sale Account Manager",
+          "Sales: Pre-Sale Account Manager",
+          "Sales: Solutions Engineer"
+        ]
+      },
+      {
+        "layer": "Software Engineer",
+        "roles": [
+          "Software Engineer: Artificial Intelligence",
+          "Software Engineer: Backend",
+          "Software Engineer: Cybersecurity",
+          "Software Engineer: Firmware",
+          "Software Engineer: Frontend",
+          "Software Engineer: Full Stack",
+          "Software Engineer: Generalist",
+          "Software Engineer: Infrastructure",
+          "Software Engineer: Operating System"
+        ]
+      },
+      {
+        "layer": "Supply Chain",
+        "roles": [
+          "Supply Chain: Logistics & Fulfillment",
+          "Supply Chain: Operations & Order Management",
+          "Supply Chain: Planning & Inventory",
+          "Supply Chain: Procurement & Sourcing",
+          "Supply Chain: Supplier & Vendor Management",
+          "Supply Chain: Trade Compliance & Customs"
+        ]
+      },
+      {
+        "layer": "Technician",
+        "roles": [
+          "Technician: Hardware",
+          "Technician: Software"
+        ]
+      }
+    ],
+    "employer_role_categories": {
+      "Amazon": [
+        "People Operations: Compliance",
+        "Program Manager",
+        "Sales Engineer"
+      ],
+      "AMD": [
+        "Data Analyst",
+        "Hardware Engineer",
+        "People Operations: Compliance",
+        "People Operations: Employee Relations",
+        "Software Engineer"
+      ],
+      "Anthropic": [
+        "Data Scientist"
+      ],
+      "Apple": [
+        "Program Manager",
+        "Software Engineer"
+      ],
+      "Applied Materials": [
+        "Data Analyst",
+        "Hardware Engineer",
+        "Industrial Engineer",
+        "Program Manager",
+        "Sales Engineer",
+        "Software Engineer",
+        "Technician: Hardware"
+      ],
+      "Broadcom": [
+        "Field Engineer",
+        "Hardware Engineer",
+        "Industrial Engineer",
+        "Project Engineer",
+        "Software Engineer",
+        "Technician: Hardware"
+      ],
+      "Cognition": [
+        "Field Engineer",
+        "Sales Engineer",
+        "Software Engineer"
+      ],
+      "Databricks": [
+        "Industrial Engineer",
+        "People Operations: Recruiter",
+        "Sales Engineer"
+      ],
+      "GitLab": [
+        "People Operations: Recruiter"
+      ],
+      "GlobalFoundries": [
+        "Data Analyst",
+        "Hardware Engineer",
+        "Industrial Engineer",
+        "People Operations: Business Partner",
+        "People Operations: Payroll",
+        "Software Engineer"
+      ],
+      "Google": [
+        "Data Analyst",
+        "Hardware Engineer",
+        "People Operations: Compliance",
+        "Product Manager",
+        "Program Manager",
+        "Sales Engineer",
+        "Software Engineer",
+        "Technician: Hardware"
+      ],
+      "HeyGen": [
+        "Software Engineer"
+      ],
+      "HP": [
+        "Data Analyst",
+        "Industrial Engineer",
+        "Program Manager",
+        "Software Engineer"
+      ],
+      "Ichor": [
+        "Data Analyst"
+      ],
+      "Intrinsic": [
+        "Software Engineer"
+      ],
+      "KLA": [
+        "Field Engineer",
+        "Hardware Engineer",
+        "Industrial Engineer",
+        "Product Manager",
+        "Program Manager",
+        "Project Engineer",
+        "Sales Engineer",
+        "Software Engineer",
+        "Technician: Hardware",
+        "Technician: Software"
+      ],
+      "Lam Research": [
+        "Field Engineer"
+      ],
+      "Marvell": [
+        "Data Analyst",
+        "Hardware Engineer",
+        "People Operations: Learning & Development",
+        "Program Manager",
+        "Project Engineer"
+      ],
+      "Menlo Research": [
+        "Hardware Engineer",
+        "Industrial Engineer",
+        "Technician: Hardware"
+      ],
+      "Meta": [
+        "People Operations: Recruiter",
+        "Product Manager",
+        "Software Engineer"
+      ],
+      "Micron": [
+        "Data Analyst",
+        "Hardware Engineer",
+        "Industrial Engineer",
+        "People Operations: Payroll",
+        "People Operations: Recruiter",
+        "Program Manager",
+        "Software Engineer",
+        "Technician: Hardware"
+      ],
+      "Microsoft": [
+        "Hardware Engineer",
+        "Program Manager",
+        "Technician: Hardware"
+      ],
+      "Mistral AI": [
+        "Data Engineer",
+        "Data Scientist",
+        "Field Engineer",
+        "Industrial Engineer",
+        "Product Manager",
+        "Program Manager",
+        "Project Engineer",
+        "Sales Engineer",
+        "Software Engineer"
+      ],
+      "MongoDB": [
+        "Sales Engineer"
+      ],
+      "Nscale": [
+        "Program Manager",
+        "Software Engineer"
+      ],
+      "Onto Innovation": [
+        "Data Analyst",
+        "Data Scientist",
+        "Field Engineer",
+        "Hardware Engineer",
+        "Sales Engineer"
+      ],
+      "OpenAI": [
+        "Data Scientist",
+        "Field Engineer",
+        "People Operations: Business Partner",
+        "People Operations: Compliance",
+        "People Operations: Employee Relations",
+        "People Operations: Exits",
+        "People Operations: Learning & Development",
+        "People Operations: Onboarding",
+        "People Operations: Recruiter",
+        "Sales Engineer",
+        "Software Engineer"
+      ],
+      "Oracle": [
+        "Program Manager",
+        "Software Engineer"
+      ],
+      "Qualcomm": [
+        "Data Analyst",
+        "Data Engineer",
+        "Hardware Engineer",
+        "Project Engineer",
+        "Technician: Hardware"
+      ],
+      "Resaro": [
+        "Sales Engineer",
+        "Software Engineer"
+      ],
+      "Rogo": [
+        "Field Engineer",
+        "Sales Engineer"
+      ],
+      "Salesforce": [
+        "Data Analyst",
+        "Industrial Engineer",
+        "People Operations: Business Partner",
+        "Program Manager"
+      ],
+      "SAP": [
+        "Software Engineer"
+      ],
+      "SemiAnalysis": [
+        "Data Analyst"
+      ],
+      "Sierra": [
+        "Data Scientist",
+        "Field Engineer",
+        "Product Manager",
+        "Program Manager",
+        "Project Engineer",
+        "Sales Engineer"
+      ],
+      "Singtel": [
+        "Data Analyst",
+        "Data Engineer",
+        "Field Engineer",
+        "Hardware Engineer",
+        "Product Manager",
+        "Program Manager",
+        "Sales Engineer",
+        "Software Engineer",
+        "Technician: Hardware",
+        "Technician: Software"
+      ],
+      "StarHub": [
+        "Data Analyst",
+        "Field Engineer",
+        "Product Manager",
+        "Program Manager",
+        "Sales Engineer",
+        "Software Engineer"
+      ],
+      "Temporal": [
+        "People Operations: Recruiter"
+      ],
+      "Tencent": [
+        "Product Manager"
+      ],
+      "Tenstorrent": [
+        "People Operations: Recruiter"
+      ],
+      "Vertiv": [
+        "Sales Engineer"
+      ],
+      "Western Digital": [
+        "People Operations: Recruiter"
+      ]
+    },
+    "degree_levels": [
+      "Diploma",
+      "Bachelor's",
+      "Master's",
+      "Doctorate"
+    ],
+    "employer_degree_levels": {
+      "AMD": [
+        "Diploma",
+        "Bachelor's",
+        "Master's"
+      ],
+      "Apple": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "Applied Materials": [
+        "Bachelor's",
+        "Master's",
+        "Doctorate"
+      ],
+      "Broadcom": [
+        "Diploma",
+        "Bachelor's",
+        "Master's",
+        "Doctorate"
+      ],
+      "Databricks": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "GlobalFoundries": [
+        "Diploma",
+        "Bachelor's",
+        "Master's"
+      ],
+      "Google": [
+        "Bachelor's",
+        "Master's",
+        "Doctorate"
+      ],
+      "HP": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "KLA": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "Lam Research": [
+        "Bachelor's"
+      ],
+      "Micron": [
+        "Diploma",
+        "Bachelor's",
+        "Master's",
+        "Doctorate"
+      ],
+      "Microsoft": [
+        "Diploma",
+        "Bachelor's"
+      ],
+      "Mistral AI": [
+        "Bachelor's",
+        "Master's",
+        "Doctorate"
+      ],
+      "MongoDB": [
+        "Bachelor's"
+      ],
+      "Onto Innovation": [
+        "Bachelor's",
+        "Master's",
+        "Doctorate"
+      ],
+      "Qualcomm": [
+        "Diploma",
+        "Bachelor's",
+        "Master's",
+        "Doctorate"
+      ],
+      "Salesforce": [
+        "Bachelor's"
+      ],
+      "Singtel": [
+        "Diploma",
+        "Bachelor's"
+      ],
+      "StarHub": [
+        "Bachelor's",
+        "Master's"
+      ]
+    },
+    "people_languages": [
+      "Japanese",
+      "Korean",
+      "Mandarin",
+      "Thai",
+      "Urdu"
+    ],
+    "employer_people_languages": {
+      "Apple": [
+        "Japanese"
+      ],
+      "Cognition": [
+        "Japanese",
+        "Korean",
+        "Mandarin"
+      ],
+      "Databricks": [
+        "Mandarin"
+      ],
+      "Google": [
+        "Japanese",
+        "Thai",
+        "Urdu"
+      ],
+      "Mistral AI": [
+        "Korean"
+      ],
+      "MongoDB": [
+        "Thai"
+      ]
+    },
+    "programming_languages": [
+      "Bash",
+      "C",
+      "C#",
+      "C++",
+      "Dart",
+      "Go",
+      "GraphQL",
+      "Groovy",
+      "Java",
+      "JavaScript",
+      "Perl",
+      "PowerShell",
+      "Python",
+      "Ruby",
+      "Scala",
+      "Shell",
+      "SQL",
+      "SystemVerilog",
+      "Tcl",
+      "TypeScript",
+      "Verilog",
+      "Visual Basic"
+    ],
+    "employer_programming_languages": {
+      "AMD": [
+        "C",
+        "C++",
+        "Groovy",
+        "Perl",
+        "Python",
+        "Ruby",
+        "Shell",
+        "SQL",
+        "SystemVerilog",
+        "Tcl",
+        "Verilog"
+      ],
+      "Apple": [
+        "GraphQL",
+        "Java",
+        "JavaScript",
+        "TypeScript"
+      ],
+      "Applied Materials": [
+        "Python",
+        "SQL"
+      ],
+      "Broadcom": [
+        "Bash",
+        "Tcl"
+      ],
+      "Databricks": [
+        "Java",
+        "JavaScript",
+        "Python",
+        "Scala",
+        "SQL",
+        "TypeScript"
+      ],
+      "GlobalFoundries": [
+        "Python",
+        "SQL"
+      ],
+      "Google": [
+        "C++",
+        "Java",
+        "JavaScript",
+        "Python",
+        "SQL"
+      ],
+      "HP": [
+        "C#",
+        "Python",
+        "SQL",
+        "Visual Basic"
+      ],
+      "Meta": [
+        "Go",
+        "Python"
+      ],
+      "Micron": [
+        "C",
+        "C++",
+        "Python",
+        "Shell",
+        "Visual Basic"
+      ],
+      "Mistral AI": [
+        "Python"
+      ],
+      "MongoDB": [
+        "C",
+        "C#",
+        "C++",
+        "Java",
+        "Python",
+        "SQL"
+      ],
+      "Nscale": [
+        "Bash",
+        "C",
+        "C++",
+        "Go",
+        "Java",
+        "Python",
+        "Shell",
+        "SQL"
+      ],
+      "Onto Innovation": [
+        "Python"
+      ],
+      "Singtel": [
+        "Java",
+        "PowerShell",
+        "Python",
+        "SQL",
+        "TypeScript"
+      ],
+      "StarHub": [
+        "C#",
+        "Dart",
+        "Go",
+        "GraphQL",
+        "Groovy",
+        "Java",
+        "JavaScript",
+        "Python",
+        "Shell",
+        "SQL",
+        "TypeScript"
+      ]
+    },
+    "city_groups": [
+      {
+        "area": "Singapore",
+        "country": "Singapore",
+        "flag": "🇸🇬",
+        "cities": [
+          {
+            "value": "Singapore",
+            "name": "Singapore"
+          }
+        ]
+      },
+      {
+        "area": "Bay Area",
+        "country": "United States of America",
+        "flag": "🇺🇸",
+        "cities": [
+          {
+            "value": "Bay Area: Berkeley, CA",
+            "name": "Berkeley, CA"
+          },
+          {
+            "value": "Bay Area: Burlingame, CA",
+            "name": "Burlingame, CA"
+          },
+          {
+            "value": "Bay Area: Campbell, CA",
+            "name": "Campbell, CA"
+          },
+          {
+            "value": "Bay Area: Cupertino, CA",
+            "name": "Cupertino, CA"
+          },
+          {
+            "value": "Bay Area: Emeryville, CA",
+            "name": "Emeryville, CA"
+          },
+          {
+            "value": "Bay Area: Foster City, CA",
+            "name": "Foster City, CA"
+          },
+          {
+            "value": "Bay Area: Fremont, CA",
+            "name": "Fremont, CA"
+          },
+          {
+            "value": "Bay Area: Los Altos, CA",
+            "name": "Los Altos, CA"
+          },
+          {
+            "value": "Bay Area: Los Gatos, CA",
+            "name": "Los Gatos, CA"
+          },
+          {
+            "value": "Bay Area: Menlo Park, CA",
+            "name": "Menlo Park, CA"
+          },
+          {
+            "value": "Bay Area: Milpitas, CA",
+            "name": "Milpitas, CA"
+          },
+          {
+            "value": "Bay Area: Mountain View, CA",
+            "name": "Mountain View, CA"
+          },
+          {
+            "value": "Bay Area: Oakland, CA",
+            "name": "Oakland, CA"
+          },
+          {
+            "value": "Bay Area: Palo Alto, CA",
+            "name": "Palo Alto, CA"
+          },
+          {
+            "value": "Bay Area: Redwood City, CA",
+            "name": "Redwood City, CA"
+          },
+          {
+            "value": "Bay Area: San Carlos, CA",
+            "name": "San Carlos, CA"
+          },
+          {
+            "value": "Bay Area: San Francisco, CA",
+            "name": "San Francisco, CA"
+          },
+          {
+            "value": "Bay Area: San Jose, CA",
+            "name": "San Jose, CA"
+          },
+          {
+            "value": "Bay Area: San Mateo, CA",
+            "name": "San Mateo, CA"
+          },
+          {
+            "value": "Bay Area: Santa Clara, CA",
+            "name": "Santa Clara, CA"
+          },
+          {
+            "value": "Bay Area: South San Francisco, CA",
+            "name": "South San Francisco, CA"
+          },
+          {
+            "value": "Bay Area: Stanford, CA",
+            "name": "Stanford, CA"
+          },
+          {
+            "value": "Bay Area: Sunnyvale, CA",
+            "name": "Sunnyvale, CA"
+          }
+        ]
+      },
+      {
+        "area": "Greater Boston Area",
+        "country": "United States of America",
+        "flag": "🇺🇸",
+        "cities": [
+          {
+            "value": "Greater Boston Area: Boston, MA",
+            "name": "Boston, MA"
+          },
+          {
+            "value": "Greater Boston Area: Burlington, MA",
+            "name": "Burlington, MA"
+          },
+          {
+            "value": "Greater Boston Area: Cambridge, MA",
+            "name": "Cambridge, MA"
+          },
+          {
+            "value": "Greater Boston Area: Lexington, MA",
+            "name": "Lexington, MA"
+          },
+          {
+            "value": "Greater Boston Area: Newton, MA",
+            "name": "Newton, MA"
+          },
+          {
+            "value": "Greater Boston Area: Somerville, MA",
+            "name": "Somerville, MA"
+          },
+          {
+            "value": "Greater Boston Area: Waltham, MA",
+            "name": "Waltham, MA"
+          },
+          {
+            "value": "Greater Boston Area: Watertown, MA",
+            "name": "Watertown, MA"
+          },
+          {
+            "value": "Greater Boston Area: Woburn, MA",
+            "name": "Woburn, MA"
+          }
+        ]
+      },
+      {
+        "area": "Greater Chicago Area",
+        "country": "United States of America",
+        "flag": "🇺🇸",
+        "cities": [
+          {
+            "value": "Greater Chicago Area: Chicago, IL",
+            "name": "Chicago, IL"
+          },
+          {
+            "value": "Greater Chicago Area: Deerfield, IL",
+            "name": "Deerfield, IL"
+          },
+          {
+            "value": "Greater Chicago Area: Evanston, IL",
+            "name": "Evanston, IL"
+          },
+          {
+            "value": "Greater Chicago Area: Naperville, IL",
+            "name": "Naperville, IL"
+          },
+          {
+            "value": "Greater Chicago Area: Northbrook, IL",
+            "name": "Northbrook, IL"
+          },
+          {
+            "value": "Greater Chicago Area: Oak Brook, IL",
+            "name": "Oak Brook, IL"
+          },
+          {
+            "value": "Greater Chicago Area: Schaumburg, IL",
+            "name": "Schaumburg, IL"
+          },
+          {
+            "value": "Greater Chicago Area: Skokie, IL",
+            "name": "Skokie, IL"
+          }
+        ]
+      },
+      {
+        "area": "Greater Los Angeles Area",
+        "country": "United States of America",
+        "flag": "🇺🇸",
+        "cities": [
+          {
+            "value": "Greater Los Angeles Area: Burbank, CA",
+            "name": "Burbank, CA"
+          },
+          {
+            "value": "Greater Los Angeles Area: Culver City, CA",
+            "name": "Culver City, CA"
+          },
+          {
+            "value": "Greater Los Angeles Area: El Segundo, CA",
+            "name": "El Segundo, CA"
+          },
+          {
+            "value": "Greater Los Angeles Area: Glendale, CA",
+            "name": "Glendale, CA"
+          },
+          {
+            "value": "Greater Los Angeles Area: Hawthorne, CA",
+            "name": "Hawthorne, CA"
+          },
+          {
+            "value": "Greater Los Angeles Area: Irvine, CA",
+            "name": "Irvine, CA"
+          },
+          {
+            "value": "Greater Los Angeles Area: Long Beach, CA",
+            "name": "Long Beach, CA"
+          },
+          {
+            "value": "Greater Los Angeles Area: Los Angeles, CA",
+            "name": "Los Angeles, CA"
+          },
+          {
+            "value": "Greater Los Angeles Area: Pasadena, CA",
+            "name": "Pasadena, CA"
+          },
+          {
+            "value": "Greater Los Angeles Area: Santa Monica, CA",
+            "name": "Santa Monica, CA"
+          }
+        ]
+      },
+      {
+        "area": "Greater Seattle Area",
+        "country": "United States of America",
+        "flag": "🇺🇸",
+        "cities": [
+          {
+            "value": "Greater Seattle Area: Bellevue, WA",
+            "name": "Bellevue, WA"
+          },
+          {
+            "value": "Greater Seattle Area: Bothell, WA",
+            "name": "Bothell, WA"
+          },
+          {
+            "value": "Greater Seattle Area: Everett, WA",
+            "name": "Everett, WA"
+          },
+          {
+            "value": "Greater Seattle Area: Kirkland, WA",
+            "name": "Kirkland, WA"
+          },
+          {
+            "value": "Greater Seattle Area: Redmond, WA",
+            "name": "Redmond, WA"
+          },
+          {
+            "value": "Greater Seattle Area: Renton, WA",
+            "name": "Renton, WA"
+          },
+          {
+            "value": "Greater Seattle Area: Seattle, WA",
+            "name": "Seattle, WA"
+          },
+          {
+            "value": "Greater Seattle Area: Tacoma, WA",
+            "name": "Tacoma, WA"
+          }
+        ]
+      },
+      {
+        "area": "New York City",
+        "country": "United States of America",
+        "flag": "🇺🇸",
+        "cities": [
+          {
+            "value": "New York City: Brooklyn, NY",
+            "name": "Brooklyn, NY"
+          },
+          {
+            "value": "New York City: Manhattan, NY",
+            "name": "Manhattan, NY"
+          },
+          {
+            "value": "New York City: New York, NY",
+            "name": "New York, NY"
+          },
+          {
+            "value": "New York City: Queens, NY",
+            "name": "Queens, NY"
+          },
+          {
+            "value": "New York City: Staten Island, NY",
+            "name": "Staten Island, NY"
+          },
+          {
+            "value": "New York City: The Bronx, NY",
+            "name": "The Bronx, NY"
+          }
+        ]
+      },
+      {
+        "area": "Washington D.C.",
+        "country": "United States of America",
+        "flag": "🇺🇸",
+        "cities": [
+          {
+            "value": "Washington D.C.: Alexandria, VA",
+            "name": "Alexandria, VA"
+          },
+          {
+            "value": "Washington D.C.: Arlington, VA",
+            "name": "Arlington, VA"
+          },
+          {
+            "value": "Washington D.C.: Bethesda, MD",
+            "name": "Bethesda, MD"
+          },
+          {
+            "value": "Washington D.C.: Herndon, VA",
+            "name": "Herndon, VA"
+          },
+          {
+            "value": "Washington D.C.: McLean, VA",
+            "name": "McLean, VA"
+          },
+          {
+            "value": "Washington D.C.: Reston, VA",
+            "name": "Reston, VA"
+          },
+          {
+            "value": "Washington D.C.: Rockville, MD",
+            "name": "Rockville, MD"
+          },
+          {
+            "value": "Washington D.C.: Silver Spring, MD",
+            "name": "Silver Spring, MD"
+          },
+          {
+            "value": "Washington D.C.: Tysons, VA",
+            "name": "Tysons, VA"
+          },
+          {
+            "value": "Washington D.C.: Washington, DC",
+            "name": "Washington, DC"
+          }
+        ]
+      }
+    ],
+    "employer_cities": {
+      "Amazon": [
+        "Singapore"
+      ],
+      "AMD": [
+        "Singapore"
+      ],
+      "Anthropic": [
+        "Singapore"
+      ],
+      "Apple": [
+        "Singapore"
+      ],
+      "Applied Materials": [
+        "Singapore"
+      ],
+      "Broadcom": [
+        "Singapore"
+      ],
+      "Cognition": [
+        "Singapore"
+      ],
+      "Databricks": [
+        "Singapore"
+      ],
+      "GitLab": [
+        "Singapore"
+      ],
+      "GlobalFoundries": [
+        "Singapore"
+      ],
+      "Google": [
+        "Singapore"
+      ],
+      "HeyGen": [
+        "Singapore",
+        "Bay Area: Palo Alto, CA",
+        "Bay Area: San Francisco, CA",
+        "Greater Los Angeles Area: Los Angeles, CA"
+      ],
+      "HP": [
+        "Singapore"
+      ],
+      "Ichor": [
+        "Singapore"
+      ],
+      "Intrinsic": [
+        "Singapore",
+        "Bay Area: Mountain View, CA"
+      ],
+      "KLA": [
+        "Singapore"
+      ],
+      "Lam Research": [
+        "Singapore"
+      ],
+      "Marvell": [
+        "Singapore"
+      ],
+      "Menlo Research": [
+        "Singapore"
+      ],
+      "Meta": [
+        "Singapore"
+      ],
+      "Micron": [
+        "Singapore"
+      ],
+      "Microsoft": [
+        "Singapore"
+      ],
+      "Mistral AI": [
+        "Singapore"
+      ],
+      "MongoDB": [
+        "Singapore"
+      ],
+      "Nscale": [
+        "Singapore"
+      ],
+      "Onto Innovation": [
+        "Singapore"
+      ],
+      "OpenAI": [
+        "Singapore"
+      ],
+      "Oracle": [
+        "Singapore"
+      ],
+      "Qualcomm": [
+        "Singapore"
+      ],
+      "Resaro": [
+        "Singapore"
+      ],
+      "Rogo": [
+        "Singapore"
+      ],
+      "Salesforce": [
+        "Singapore"
+      ],
+      "SAP": [
+        "Singapore"
+      ],
+      "SemiAnalysis": [
+        "Singapore"
+      ],
+      "Sierra": [
+        "Singapore"
+      ],
+      "Singtel": [
+        "Singapore"
+      ],
+      "StarHub": [
+        "Singapore"
+      ],
+      "Temporal": [
+        "Singapore"
+      ],
+      "Tencent": [
+        "Singapore"
+      ],
+      "Tenstorrent": [
+        "Singapore"
+      ],
+      "Vertiv": [
+        "Singapore"
+      ],
+      "Western Digital": [
+        "Singapore"
+      ]
+    },
+    "employer_areas": {
+      "Amazon": [
+        "Singapore"
+      ],
+      "AMD": [
+        "Singapore"
+      ],
+      "Anthropic": [
+        "Singapore"
+      ],
+      "Apple": [
+        "Singapore"
+      ],
+      "Applied Materials": [
+        "Singapore"
+      ],
+      "Broadcom": [
+        "Singapore"
+      ],
+      "Cognition": [
+        "Singapore"
+      ],
+      "Databricks": [
+        "Singapore"
+      ],
+      "GitLab": [
+        "Singapore"
+      ],
+      "GlobalFoundries": [
+        "Singapore"
+      ],
+      "Google": [
+        "Singapore"
+      ],
+      "HeyGen": [
+        "Singapore",
+        "Bay Area",
+        "Greater Los Angeles Area"
+      ],
+      "HP": [
+        "Singapore"
+      ],
+      "Ichor": [
+        "Singapore"
+      ],
+      "Intrinsic": [
+        "Singapore",
+        "Bay Area"
+      ],
+      "KLA": [
+        "Singapore"
+      ],
+      "Lam Research": [
+        "Singapore"
+      ],
+      "Marvell": [
+        "Singapore"
+      ],
+      "Menlo Research": [
+        "Singapore"
+      ],
+      "Meta": [
+        "Singapore"
+      ],
+      "Micron": [
+        "Singapore"
+      ],
+      "Microsoft": [
+        "Singapore"
+      ],
+      "Mistral AI": [
+        "Singapore"
+      ],
+      "MongoDB": [
+        "Singapore"
+      ],
+      "Nscale": [
+        "Singapore"
+      ],
+      "Onto Innovation": [
+        "Singapore"
+      ],
+      "OpenAI": [
+        "Singapore"
+      ],
+      "Oracle": [
+        "Singapore"
+      ],
+      "Qualcomm": [
+        "Singapore"
+      ],
+      "Resaro": [
+        "Singapore"
+      ],
+      "Rogo": [
+        "Singapore"
+      ],
+      "Salesforce": [
+        "Singapore"
+      ],
+      "SAP": [
+        "Singapore"
+      ],
+      "SemiAnalysis": [
+        "Singapore"
+      ],
+      "Sierra": [
+        "Singapore"
+      ],
+      "Singtel": [
+        "Singapore"
+      ],
+      "StarHub": [
+        "Singapore"
+      ],
+      "Temporal": [
+        "Singapore"
+      ],
+      "Tencent": [
+        "Singapore"
+      ],
+      "Tenstorrent": [
+        "Singapore"
+      ],
+      "Vertiv": [
+        "Singapore"
+      ],
+      "Western Digital": [
+        "Singapore"
+      ]
+    },
+    "area_data": {
+      "Bay Area": "/tables/job_listings_in_us/employers.json",
+      "New York City": "/tables/job_listings_in_us/employers.json"
+    }
+  }
+}

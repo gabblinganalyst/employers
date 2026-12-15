@@ -1,0 +1,19 @@
+{
+  "ignores": [
+    {
+      "check": "P6",
+      "path": "employers/README.md",
+      "reason": "Public employer careers portal URLs contain long numeric IDs that trigger Luhn regex false positives"
+    },
+    {
+      "check": "P6",
+      "path": "employment_opportunities/**",
+      "reason": "Public employer job listing URLs contain long numeric job IDs that trigger Luhn regex false positives"
+    },
+    {
+      "check": "P6",
+      "path": "docs/data/employers-*.json",
+      "reason": "Public employer careers portal URLs in GitHub Pages JSON contain long numeric IDs that trigger Luhn regex false positives"
+    }
+  ]
+}

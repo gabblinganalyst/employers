@@ -1,0 +1,721 @@
+{
+  "01.AI": {
+    "primary": "AI Applications: Enterprise Agents",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Adobe": {
+    "primary": "Non-AI Business: Business Software",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "AIUC": {
+    "primary": "AI Platform: Safety & Security",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Alibaba Group": {
+    "primary": "Non-AI Business: Digital Marketplace",
+    "secondary": [
+      "AI Infrastructure: Cloud Service Provider",
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Amazon": {
+    "primary": "Non-AI Business: Digital Marketplace",
+    "secondary": [
+      "AI Infrastructure: Hyperscaler",
+      "AI Infrastructure: Cloud Service Provider",
+      "AI Models: Foundation Model",
+      "Non-AI Business: Digital Advertising",
+      "Non-AI Business: Digital Entertainment"
+    ]
+  },
+  "Anaconda": {
+    "primary": "AI Applications: Developer Tools",
+    "secondary": [
+      "AI Models: Model Hub"
+    ]
+  },
+  "Andon Labs": {
+    "primary": "AI Platform: Benchmark",
+    "secondary": []
+  },
+  "Ant Group": {
+    "primary": "Non-AI Business: Digital Payments",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Anthropic": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Arcee AI": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Arize AI": {
+    "primary": "AI Platform: Observability",
+    "secondary": []
+  },
+  "Arthur AI": {
+    "primary": "AI Platform: Observability",
+    "secondary": []
+  },
+  "Artificial Analysis": {
+    "primary": "AI Platform: Benchmark",
+    "secondary": []
+  },
+  "Baidu": {
+    "primary": "Non-AI Business: Digital Advertising",
+    "secondary": [
+      "AI Infrastructure: Cloud Service Provider",
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Boundary": {
+    "primary": "AI Platform: Agent Framework",
+    "secondary": [
+      "AI Platform: Observability",
+      "AI Applications: Developer Tools"
+    ]
+  },
+  "Braintrust": {
+    "primary": "AI Platform: Evaluation",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "ByteDance": {
+    "primary": "Non-AI Business: Digital Entertainment",
+    "secondary": [
+      "AI Models: Foundation Model",
+      "Non-AI Business: Digital Advertising"
+    ]
+  },
+  "Civitai": {
+    "primary": "AI Models: Model Hub",
+    "secondary": []
+  },
+  "ClearML": {
+    "primary": "AI Platform: Training & Fine-tuning",
+    "secondary": [
+      "AI Infrastructure: Inference",
+      "AI Platform: Observability"
+    ]
+  },
+  "CloudsineAI": {
+    "primary": "AI Platform: Observability",
+    "secondary": []
+  },
+  "Cohere": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Comet": {
+    "primary": "AI Platform: Observability",
+    "secondary": [
+      "AI Models: Model Hub"
+    ]
+  },
+  "Confident AI": {
+    "primary": "AI Platform: Evaluation",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "CopilotKit": {
+    "primary": "AI Platform: Agent Framework",
+    "secondary": []
+  },
+  "Coralogix": {
+    "primary": "Non-AI Business: Business Software",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "Coval": {
+    "primary": "AI Platform: Evaluation",
+    "secondary": []
+  },
+  "DagsHub": {
+    "primary": "AI Models: Model Hub",
+    "secondary": [
+      "AI Platform: Data Sourcing & Annotation"
+    ]
+  },
+  "Daily": {
+    "primary": "AI Applications: Developer Tools",
+    "secondary": [
+      "AI Platform: Agent Framework"
+    ]
+  },
+  "Databricks": {
+    "primary": "Non-AI Business: Data Value Chain",
+    "secondary": [
+      "AI Models: Foundation Model",
+      "AI Platform: Observability"
+    ]
+  },
+  "Datadog": {
+    "primary": "Non-AI Business: Business Software",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "Dataloop": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "Non-AI Business: Data Value Chain"
+    ]
+  },
+  "DeepSeek": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "DFSX": {
+    "primary": "AI Infrastructure: Silicon & Hardware",
+    "secondary": []
+  },
+  "Dify": {
+    "primary": "AI Platform: Agent Framework",
+    "secondary": []
+  },
+  "Discovery Loop": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Docker": {
+    "primary": "AI Applications: Developer Tools",
+    "secondary": [
+      "AI Models: Model Hub"
+    ]
+  },
+  "Dynatrace": {
+    "primary": "Non-AI Business: Business Software",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "Element Labs": {
+    "primary": "AI Models: Model Hub",
+    "secondary": [
+      "AI Applications: Developer Tools"
+    ]
+  },
+  "Encord": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Evident Machines": {
+    "primary": "AI Platform: Benchmark",
+    "secondary": []
+  },
+  "Evidently AI": {
+    "primary": "AI Platform: Observability",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Fiddler AI": {
+    "primary": "AI Platform: Observability",
+    "secondary": []
+  },
+  "GitLab": {
+    "primary": "AI Applications: Developer Tools",
+    "secondary": [
+      "AI Models: Model Hub"
+    ]
+  },
+  "Google": {
+    "primary": "Non-AI Business: Digital Advertising",
+    "secondary": [
+      "AI Infrastructure: Hyperscaler",
+      "AI Infrastructure: Cloud Service Provider",
+      "AI Models: Foundation Model",
+      "Non-AI Business: Digital Entertainment"
+    ]
+  },
+  "Grafana Labs": {
+    "primary": "Non-AI Business: Business Software",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "Hatchet": {
+    "primary": "AI Platform: Agent Runtime & Sandboxes",
+    "secondary": [
+      "AI Platform: Agent Framework"
+    ]
+  },
+  "Honeycomb": {
+    "primary": "Non-AI Business: Business Software",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "HoneyHive": {
+    "primary": "AI Platform: Observability",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Huawei": {
+    "primary": "Non-AI Business: Electronics Hardware",
+    "secondary": [
+      "AI Infrastructure: Silicon & Hardware",
+      "AI Infrastructure: Cloud Service Provider",
+      "AI Models: Foundation Model"
+    ]
+  },
+  "HumanSignal": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "IBM": {
+    "primary": "Non-AI Business: Business Software",
+    "secondary": [
+      "AI Infrastructure: Cloud Service Provider",
+      "AI Models: Foundation Model",
+      "Non-AI Business: Consulting"
+    ]
+  },
+  "Inngest": {
+    "primary": "AI Platform: Agent Runtime & Sandboxes",
+    "secondary": [
+      "AI Platform: Agent Framework"
+    ]
+  },
+  "Intelligence": {
+    "primary": "AI Platform: Benchmark",
+    "secondary": []
+  },
+  "Invisible Technologies": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "JD.com": {
+    "primary": "Non-AI Business: Digital Marketplace",
+    "secondary": []
+  },
+  "JFrog": {
+    "primary": "AI Applications: Developer Tools",
+    "secondary": [
+      "AI Models: Model Hub"
+    ]
+  },
+  "Kuaishou Technology": {
+    "primary": "Non-AI Business: Digital Entertainment",
+    "secondary": [
+      "AI Models: Foundation Model",
+      "Non-AI Business: Digital Advertising"
+    ]
+  },
+  "Labelbox": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Laminar": {
+    "primary": "AI Platform: Observability",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "LandingAI": {
+    "primary": "AI Platform: Training & Fine-tuning",
+    "secondary": [
+      "AI Platform: Tools & Integrations",
+      "AI Platform: Data Sourcing & Annotation"
+    ]
+  },
+  "LangChain": {
+    "primary": "AI Platform: Agent Framework",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "Langfuse": {
+    "primary": "AI Platform: Observability",
+    "secondary": []
+  },
+  "LastMile AI": {
+    "primary": "AI Platform: Agent Framework",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "LG AI Research": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Lightly": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": []
+  },
+  "Liquid AI": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "LiteLLM": {
+    "primary": "AI Platform: Tools & Integrations",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "LLM Stats": {
+    "primary": "AI Platform: Benchmark",
+    "secondary": []
+  },
+  "Lunary": {
+    "primary": "AI Platform: Observability",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Manus": {
+    "primary": "AI Applications: Enterprise Agents",
+    "secondary": [
+      "AI Platform: Agent Runtime & Sandboxes"
+    ]
+  },
+  "Maxim AI": {
+    "primary": "AI Platform: Evaluation",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "Meituan": {
+    "primary": "Non-AI Business: Digital Marketplace",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Menlo Research": {
+    "primary": "AI Models: Model Hub",
+    "secondary": [
+      "AI Applications: Developer Tools"
+    ]
+  },
+  "Meta": {
+    "primary": "Non-AI Business: Digital Advertising",
+    "secondary": [
+      "AI Models: Foundation Model",
+      "Non-AI Business: Digital Entertainment",
+      "Non-AI Business: Consumer Hardware"
+    ]
+  },
+  "Microsoft": {
+    "primary": "AI Infrastructure: Hyperscaler",
+    "secondary": [
+      "AI Models: Foundation Model",
+      "Non-AI Business: Digital Advertising",
+      "Non-AI Business: Digital Entertainment"
+    ]
+  },
+  "MiniMax": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Mistral AI": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Moonshot AI": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "NAVER": {
+    "primary": "Non-AI Business: Digital Advertising",
+    "secondary": [
+      "AI Models: Foundation Model",
+      "Non-AI Business: Digital Marketplace"
+    ]
+  },
+  "Nestria AI": {
+    "primary": "AI Platform: Observability",
+    "secondary": []
+  },
+  "New Relic": {
+    "primary": "Non-AI Business: Business Software",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "Nomic AI": {
+    "primary": "AI Models: Model Hub",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "NVIDIA": {
+    "primary": "AI Infrastructure: Silicon & Hardware",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Okareo": {
+    "primary": "AI Platform: Evaluation",
+    "secondary": []
+  },
+  "OpenAI": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Openbenchmarks": {
+    "primary": "AI Platform: Benchmark",
+    "secondary": []
+  },
+  "Orkes": {
+    "primary": "AI Platform: Agent Runtime & Sandboxes",
+    "secondary": [
+      "AI Platform: Agent Framework"
+    ]
+  },
+  "Patronus AI": {
+    "primary": "AI Platform: Evaluation",
+    "secondary": []
+  },
+  "Poolside": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Prefect": {
+    "primary": "AI Platform: Agent Runtime & Sandboxes",
+    "secondary": [
+      "AI Platform: Agent Framework"
+    ]
+  },
+  "Prime Intellect": {
+    "primary": "AI Platform: Training & Fine-tuning",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "PromptLayer": {
+    "primary": "AI Platform: Observability",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Pydantic": {
+    "primary": "AI Platform: Observability",
+    "secondary": [
+      "AI Platform: Agent Framework",
+      "AI Applications: Developer Tools"
+    ]
+  },
+  "Qwen": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Ragas": {
+    "primary": "AI Platform: Evaluation",
+    "secondary": []
+  },
+  "Raindrop AI": {
+    "primary": "AI Platform: Observability",
+    "secondary": []
+  },
+  "Reflection AI": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Resaro": {
+    "primary": "AI Platform: Evaluation",
+    "secondary": []
+  },
+  "Respan": {
+    "primary": "AI Platform: Observability",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Ricursive Intelligence": {
+    "primary": "AI Infrastructure: Silicon & Hardware",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Rise Data Labs": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation",
+      "AI Platform: Benchmark"
+    ]
+  },
+  "Roboflow": {
+    "primary": "AI Models: Model Hub",
+    "secondary": [
+      "AI Platform: Data Sourcing & Annotation"
+    ]
+  },
+  "Safe Superintelligence": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Salesforce": {
+    "primary": "AI Applications: Enterprise Agents",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Samsung": {
+    "primary": "Non-AI Business: Electronics Hardware",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Scale AI": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation",
+      "AI Platform: Benchmark",
+      "AI Applications: Enterprise Agents"
+    ]
+  },
+  "Scorecard": {
+    "primary": "AI Platform: Evaluation",
+    "secondary": []
+  },
+  "SenseTime": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Sentry": {
+    "primary": "AI Applications: Developer Tools",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "Snap": {
+    "primary": "Non-AI Business: Digital Entertainment",
+    "secondary": [
+      "Non-AI Business: Digital Advertising"
+    ]
+  },
+  "Sony": {
+    "primary": "Non-AI Business: Digital Entertainment",
+    "secondary": [
+      "Non-AI Business: Consumer Hardware",
+      "Non-AI Business: Electronics Hardware"
+    ]
+  },
+  "Stability AI": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "SuperAnnotate": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Surge AI": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation",
+      "AI Platform: Benchmark"
+    ]
+  },
+  "Temporal": {
+    "primary": "AI Platform: Agent Runtime & Sandboxes",
+    "secondary": [
+      "AI Platform: Agent Framework"
+    ]
+  },
+  "Tencent": {
+    "primary": "Non-AI Business: Digital Entertainment",
+    "secondary": [
+      "AI Infrastructure: Cloud Service Provider",
+      "AI Models: Foundation Model",
+      "Non-AI Business: Digital Advertising",
+      "Non-AI Business: Digital Payments"
+    ]
+  },
+  "Thinking Machines": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "Toloka": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation",
+      "AI Platform: Benchmark"
+    ]
+  },
+  "TrueFoundry": {
+    "primary": "AI Platform: Agent Runtime & Sandboxes",
+    "secondary": [
+      "AI Platform: Observability"
+    ]
+  },
+  "Ultralytics": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": [
+      "AI Platform: Data Sourcing & Annotation",
+      "AI Platform: Training & Fine-tuning"
+    ]
+  },
+  "Unconventional AI": {
+    "primary": "AI Infrastructure: Silicon & Hardware",
+    "secondary": []
+  },
+  "Union.ai": {
+    "primary": "AI Platform: Agent Runtime & Sandboxes",
+    "secondary": [
+      "AI Platform: Agent Framework"
+    ]
+  },
+  "Vals AI": {
+    "primary": "AI Platform: Benchmark",
+    "secondary": []
+  },
+  "Voxel51": {
+    "primary": "AI Platform: Data Sourcing & Annotation",
+    "secondary": [
+      "AI Platform: Evaluation"
+    ]
+  },
+  "Writer": {
+    "primary": "AI Applications: Enterprise Agents",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "xAI": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  },
+  "XBOW": {
+    "primary": "AI Platform: Safety & Security",
+    "secondary": []
+  },
+  "Xiaohongshu": {
+    "primary": "Non-AI Business: Digital Entertainment",
+    "secondary": [
+      "Non-AI Business: Digital Advertising"
+    ]
+  },
+  "Xiaomi": {
+    "primary": "Non-AI Business: Consumer Hardware",
+    "secondary": [
+      "AI Models: Foundation Model"
+    ]
+  },
+  "Zhipu AI": {
+    "primary": "AI Models: Foundation Model",
+    "secondary": []
+  }
+}
